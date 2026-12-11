@@ -394,5 +394,108 @@
   "notes": [
    "Ends with ॥ without number (verse 24). Footnote figure stands at the head of स्थाप्या (passB/crops/p13_chedya.png)."
   ]
+ },
+ {
+  "n": 26,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "अन्तःसारास्तु वृक्षाः पनसतरुमुखाः सर्वसाराश्च शाका-\nश्चिञ्चाद्यास्तालकेरक्रमुकयवफलाद्या बहिस्सारवृक्षाः ।\nनिःसाराः शिग्रुसप्तच्छदशुकतरवः किंशुकाद्याश्च कार्या-\nस्तेष्वाद्या मध्यभागे बहिरपि च ततः सवसारास्ततोऽन्ये ॥",
+  "scan_page": [
+   13,
+   14
+  ],
+  "printed_page": "5-6",
+  "footnotes": [],
+  "uncertain": [
+   "सवसारास्ततोऽन्ये: printed सव (full स, no reph) where सर्व might be expected; kept as printed (passB/crops/p14_sarva.png)."
+  ],
+  "notes": [
+   "Page break after line 2. Ends with ॥ without number (verse 25)."
+  ]
+ },
+ {
+  "n": 27,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "कारस्करारुष्करकण्टकिद्रुश्लेष्मातकाक्षद्रुमपीलुनिम्बाः ।\nस्नुहीपिशाचद्रुमहेमदुग्धाः सर्वत्र नेष्टा अपि शिग्रुरन्तः ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "6",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 26)."
+  ]
+ },
+ {
+  "n": 28,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "विष्णोः पृष्ठे च वामे नरभवनमनर्थप्रदं दक्षिणे चा-\nप्यग्रे भागे च कालीनरहरिशिवतद्भिन्नसर्वोग्रमूर्तेः ।\nआर्यो निम्नस्थलस्थो यदि मनुजगृहं दक्षिणेऽग्रेऽस्य तस्मा-\nदुच्चत्वं नेष्टमिष्टं निकटमपि तदन्यत्र तत्पादभाजाम् ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "6",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 27)."
+  ]
+ },
+ {
+  "n": 29,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "व्रीहिक्षेत्रादिदेवालयजलधिनदीतापसागारगोष्ठ-\nग्रामादीनामतीवान्तिकमपकुरुते नैकधा मन्दिरेषु ।\nदेवागारान्नराणामतिशुभदमिदं किञ्चिदूनं समं वा\nतस्मादभ्युन्नतं च द्वितलविधिरयं नेष्यते तत्समीपे ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "6",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 28)."
+  ]
+ },
+ {
+  "n": 30,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "विप्रादिक्रमतः कुशेषुवनदूर्वाकाशयुक्ता भुव-\nस्तुल्यातानवितानसिन्धुररसाब्ध्यंशाधिदीर्घा अपि ।\nश्वेता पाटलपीतमेचकरुचश्चाज्यासृगन्नासवा-\nमोदाः स्वादुकषायतिक्तकटुकास्वादान्विताश्च स्मृताः ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "6",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 29)."
+  ]
+ },
+ {
+  "n": 31,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "विप्राणां भूरवागुन्नतधनदनतोदुम्बराढ्या शुभा स्यात्\nप्राङ्निम्ना वारुणोच्चा चलदलसहिता भूः शुभा बाहुजानाम् ।\nप्रागुच्चाब्धीशनिम्ना वटतरुसहिता भूर्विशां पादजानां\nसा सप्लक्षा तथा [1]चेद् यमनतधरणी चान्यथा सर्ववर्ज्याः ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "6",
+  "footnotes": [
+   "[1] 'वे' ख. ग. पाठः."
+  ],
+  "uncertain": [
+   "Footnote figure: a small mark stands above-left of चेद्; taken as the figure 1 (passB/crops/p14_bot.png)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 30)."
+  ]
  }
 ]
