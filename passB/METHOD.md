@@ -8,3 +8,8 @@
 ## Decision log
 - Typography: the space before a daṇḍa is normalised to one space (' ।', ' ॥'); where the print sets ॥N॥ without spaces it is kept so. Line breaks as printed; a hyphen at a line end is kept as '-'.
 - Scan p. 18: two lines begin in the gutter and lose their first akṣara (conjecture recorded in 'uncertain'). The second DLI scan was not consulted (not needed for page images elsewhere; letters supplied only as flagged conjecture).
+- Self-check (scan p. 13): the ligature of reph + ऋ (निर्ऋति, नैर्ऋत) is one sort in this fount; transcribed uniformly as र्ऋ. Records 246, 251, 253, 254, 256 first had रृ and were changed to र्ऋ.
+- Self-check, record 41: "सुविहितमिह" -> "सुविहितामिह" (long ā after hita on scan p. 16).
+- Self-check, record 44: "धात्रीतलेऽब्ध्यंशिनि मानुषाख्यं" -> "धात्रीतलेऽब्ध्यंशिनि, मानुषाख्यं" (comma printed after aṃśini).
+- Self-check, record 52: footnote 'लतं वा' -> 'लतं बा' (scan p. 17 foot).
+- Self-check, record 71: "करकिष्कुवरत्नि" -> "करकिष्क्वरत्नि" (ligature is ष्क्व, no u-sign, scan p. 21).
