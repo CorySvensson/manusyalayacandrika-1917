@@ -1484,5 +1484,97 @@
   "footnotes": [],
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 92,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "22",
+  "deva": "पादुकयुगलाव्ध्यधिको दण्डः प्रोक्तोऽधमः सुरागारे ।\nप्रासादाद् बहिरेतैर्मर्यादाः पञ्च तत्र कल्प्याः स्युः ॥ २२ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "16",
+  "footnotes": [],
+  "uncertain": [
+   "पादुकयुगलाव्ध्यधिको: printed with व्ध (व, not ब) in the compound ligature; read as printed (अब्ध्यधिक expected)."
+  ],
+  "notes": []
+ },
+ {
+  "n": 93,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "23",
+  "deva": "यानाङ्गादिषु केतुरेव विहितः सर्वत्र शस्तो ह्ययं\nपर्यङ्कादिषु कुञ्जरो मृगपतिः पीठासनादौ हितः ।\nभाण्डे कूपतटाकपञ्जरविधौ योनिर्वृषो वा ध्वजो-\nऽथाश्वत्थादिसमस्तकुट्टिमविधौ केतुर्विधेयः सदा ॥ २३ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "16",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 94,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "अन्तर्योनिर्मानपात्रादिवापीकूपादीनामङ्गणे गर्भगेहे ।\nतुर्यश्रागारोत्तरव्यासमध्ये कुत्राप्युक्तोऽन्यत्र सर्वत्र बाह्ये ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "16",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 24)."
+  ]
+ },
+ {
+  "n": 95,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "25",
+  "deva": "इष्टातानवितानमाननिचये त्रिघ्नेऽष्टभिर्भाजिते\nशेषो योनिरिह व्ययो मुनियुजाथायोऽष्टनिघ्नेऽरुणैः ।\nऋक्षैर्ऋक्षमवाप्तिरत्र तु वयो ज्ञेयं तिथिस्त्रिंशता\nवारो भूमिधरैर्निधिप्रगुणिते धर्माहते वा व्ययः ॥ २५ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "16",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 96,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "ध्वजधूमसिंहकुक्कुरवृषखरगजवायसाः क्रमेण स्युः ।\nप्रागादियोनयोऽष्टौ तेष्वयुजः सम्पदे युजो विपदे ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "16",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 26)."
+  ]
+ },
+ {
+  "n": 97,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "27",
+  "deva": "केतुयोनिरभिवाञ्छितार्थदः\nसात्त्विकोऽमरगुरुर्द्विजो भवेत् ।\nपूर्वदिक्ष्वभिहितोऽपि सर्वदा\nसर्वदिक्ष्वविहितो विशेषतः ॥ २७ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "16",
+  "footnotes": [],
+  "uncertain": [
+   "विशेषतः: a speck after the first daṇḍa of ॥ २७ ॥ is not a mark."
+  ],
+  "notes": []
  }
 ]
