@@ -2096,5 +2096,85 @@
   "notes": [
    "Ends with ॥ without number (verse 15)."
   ]
+ },
+ {
+  "n": 131,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "16",
+  "deva": "सर्वत्रापि च कोणगेहपरिणाहाप्त्यै स्वदिग्योनिरे-\nवोक्तस्तत्र विदिग्गृहास्तु सकला जन्या भवन्त्येव हि ।\nदिक्शालाजनका भवन्ति च ततः केतुर्भवेदीश्वरे\nसिंहोऽग्नौ निर्ऋतौ वृषः करिवरो वायौ नृणां धामनि ॥ १६ ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "22",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 132,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "एवं संश्लिष्टभिन्नालयविधिवदथाकल्प्य सर्वोत्तराणि\nस्वोक्तैर्दिग्योनिभिश्चैव च परिधिमुपादाय कोणालयानाम् ।\nदिग्गेहान्तान्तराले पृथगपि च महाद्वारमध्यं विनान्य-\nत्रादध्यात् कोणगेहोत्तरमपरिमितिश्लिष्टभिन्नाष्टशाला ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "22",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 17). Left part of the lower page is shaded (gutter); text legible."
+  ]
+ },
+ {
+  "n": 133,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "18",
+  "deva": "कोणगृहोत्तरयोगः सन्धिमृते दिग्गृहोत्तरान्तेषु ।\nयत्र स्यात् तत्र भवेद् भिन्नत्वं तद्गृहाश्चतुर्धेति ॥ १८ ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "22",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 134,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "दीर्घव्यासाद्यभावे पृथगथ विधिवत् सन्ति कर्मोक्तनीत्या\nसन्धायाकोणगेहावधि बहिरुदितान्युत्तराण्यत्र धीमान् ।\nआधारीकृत्य पूर्वापरनिलयबहिष्ठोत्तरस्याग्रमूला-\nवाधेयत्वेन चान्यद् द्वितयमिति चतुष्कोणसन्धिं विधाय ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "22",
+  "footnotes": [],
+  "uncertain": [
+   "सन्धायाकोण: read so in the shaded gutter (passB/crops/p30_left_e.png)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 19)."
+  ]
+ },
+ {
+  "n": 135,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "नाहं केतुजमेवमत्र बहिरप्यन्तश्च कृत्वा विदिग्-\nगेहान्तर्विहितोत्तरैर्विरहितं त्वन्तःस्थकोणेष्वपि ।\nसन्दध्याद् बहिरुत्तरोक्तवदिदं स्यान्मिश्रभिन्नं चतुः-\nशालं दिङ्निलयाः स्वयोनिगतिभिर्युक्ताः समस्ता अपि॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "22",
+  "footnotes": [],
+  "uncertain": [
+   "सन्दध्याद्: first akṣara in the dark gutter, read स."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 20)."
+  ]
  }
 ]
