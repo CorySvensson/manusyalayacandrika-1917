@@ -4039,5 +4039,83 @@
   "notes": [
    "Ends with ॥ without number (verse 33)."
   ]
+ },
+ {
+  "n": 248,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "34",
+  "deva": "क्षेत्रस्य कोणगतरज्जुमतीत्य यानं\nनेच्छन्ति केचन गवामखिलेषु दिक्षु ।\nमुख्यं वृषं न मृगराट्करणेषु सिंह-\nव्याघ्रौ स्थिरं च करणं शुनि गर्दभाद्याः ॥ ३४ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "41",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 249,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "35",
+  "deva": "पर्जन्ये पचनालयं शिखिनि वा मेषे वृषे वानिले\nतत्रैवापि च भुक्तिसद्म मकरे चापांपतौ चेष्यते ।\nकुम्भे सौख्यगृहं तथैव मकरे वायौ तदावश्यके\nकर्तव्यं वृषमेषयोरिदमथो वायौ तथोलूखलम् ॥ ३५ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "41",
+  "footnotes": [],
+  "uncertain": [
+   "सौख्यगृहं: first akṣara read सौ."
+  ],
+  "notes": []
+ },
+ {
+  "n": 250,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "36",
+  "deva": "मीने कूपमतीव मुख्यमुदितं सर्वार्थपुष्टिप्रदं\nमेषे चापि घटे च भूतिकृदिदं नक्रे वृषेऽर्थप्रदम् ।\nआपे कूपमथापवत्सकपदे मुख्यं तथैवेन्द्रजि-\nत्कोष्ठे दृष्टमपांपतौ तु शुभदं नारीक्षयं मारुते ॥ ३६ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "41",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 251,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "कूपं शोभनमन्तरिक्षपदकेऽप्येवं तटाकं हितं\nमाहेन्द्रे च महीधरे च वरुणे सोमे शिवे मेषभे ।\nवायौ वा निरृतौ च दृष्टमथवा स्नानादिपानादिषु\nप्रायो नैकजलं(हितं ?) नदीजलमृतेऽत्रान्यत् पृथक् कल्पयेत् ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "41",
+  "footnotes": [],
+  "uncertain": [
+   "निरृतौ: printed with a र + ृ ligature as on p. 48."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 37). Editor's bracketed query printed: नैकजलं(हितं ?)."
+  ]
+ },
+ {
+  "n": 252,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "38",
+  "deva": "आग्नेय्यां भवनस्य कूपखननं पूर्वं कृतं वा तथा\nवापी दाहभयादिकं प्रकुरुते तद्वत् फलं दक्षिणे ।\nग्रामादेरपि दीर्घिकादि कतिचिन्नेच्छन्ति याम्ये तथै-\nवारामो गृहसन्निधौ फणभृतां वासोऽपि नैवेष्यते ॥ ३८ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "41",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Printer's signature 'G' and a library accession stamp at the foot (not transcribed)."
+  ]
  }
 ]
