@@ -1,0 +1,78 @@
+id	decision	scan_page	page_shows	crop
+d001	A	10	बहुधात्म- (ब with its inner stroke, as in बालविबोधने)	compare/crops/d001.png
+d002	B	11	विप्रवर्यैः (ai-stroke clear)	compare/crops/d002.png
+d003	B	12	गोमर्त्यैः (repha over त्यै)	compare/crops/d003.png
+d004	A	12	केशाचिति (ā-bar after श)	compare/crops/d004.png
+d005	B	12	ह्न्य ligature (vahny-anta); A had dropped the virāma in encoding	compare/crops/d005.png
+d006	B	12	तादृक्क्षितौ (दृ with the ṛ-hook, not a doubled द)	compare/crops/d006.png
+d007	B	14	सवसारा- printed without repha (sic, for सर्वसारा-)	compare/crops/d007.png
+d010	B	16	सुविहितामिह (sic)	compare/crops/d010.png
+d008	A	15	क्षमां (क्ष + म, not the conjunct क्ष्म)	compare/crops/d008.png
+d009	A	16	गतदिनाङ्कं	compare/crops/d009.png
+d011	B	16	a comma is printed after धात्रीतलेऽब्ध्यंशिनि	compare/crops/d011.png
+d013	A	18	first akṣara lost in the gutter (crop from x=2% shows only ावत्): keep the editorial bracket [य]	compare/crops/d014.png
+d014	A	18	क्षेत्राप्तिरन्तः (प्ति)	compare/crops/d014.png
+d015	A	18	first akṣara lost in the gutter (only र्यादा visible): keep [म]	compare/crops/d014.png
+d016	A	19	भृशखगौ (au-stroke over ग; dual like रविसत्यकौ)	compare/crops/d016.png
+d017	B	19	नागान् with the footnote figure set over ग (the footnote gives the variant गौ, so the text reads गा)	compare/crops/d017.png
+d012	B	17	काष्टिभागः (i-stroke before ष्ट; sic)	compare/crops/d012.png
+d018	B	20	विदार्याह्वयां (anusvāra)	compare/crops/d018.png
+d019	B	20	प्रहतो (no स)	compare/crops/d019.png
+d020	B	20	स्थितवानमर्त्यपतिर् (म)	compare/crops/d020.png
+d023	B	23	the closing mark after १९ is printed as two single strokes ।। (spacing irregular), recorded as । ।	compare/crops/d023.png
+d021	B	21	करकिष्क्वरत्नि (ष्क्व conjunct: kiṣku + aratni)	compare/crops/d021.png
+d022	B	22	अष्टाद्यङ्गैर् (ङ्ग, not ङ्क)	compare/crops/d022.png
+d025	A	26	वार्काहृते (same हृ glyph as वसुहृते in the line)	compare/crops/d025.png
+d026	A	27	अद्रिहृते (हृ glyph with the hook)	compare/crops/d026.png
+d024	B	24	ह्ययं (ह्य conjunct)	compare/crops/d024.png
+d027	B	27	ध्रुवधान्य-; the mark over व is the footnote figure 1 (variant वधनधा), not an e-stroke	compare/crops/d027.png
+d028	B	28	तत्तद् (faint but legible at enhancement; no editorial bracket needed)	compare/crops/d029.png
+d029	A	28	उत्तरादेर्घनं: the line ends ...देर्घनं with anusvāra (B उत्तरार्द्धेन does not fit the visible letters); उत्त faint	compare/crops/d029.png
+d030	A	28	षड्ढस्ता- (ड with stacked ढ: ṣaḍ + hasta in sandhi)	compare/crops/d030.png
+d032	B	31	मष्ट्यंश- (ष्ट्य conjunct)	compare/crops/d032.png
+d034	A	32	चार्थार्तिं	compare/crops/d033.png
+d031	B	28	व्यत्यासक्रियया	compare/crops/d031.png
+d033	neither	32	कौञ्चाभिधे: the conjunct has the same shape as ञ्च in पञ्च- (p. 21); footnote figure 2 over कौ (variant कोपाभि); kept as uncertain	compare/crops/d033.png
+d035	A	33	रसाद्य- / ष्टाङ्काशांशै- (6, 8, 9, 10 = rasa, aṣṭa, aṅka, āśā; no anusvāra after ङ्का)	compare/crops/d035.png
+d036	A	33	चतुरश्रेष्टाष्ट- (no avagraha printed)	compare/crops/d036.png
+d037	B	34	तद्द्विगुचितानि (द्द्वि)	compare/crops/d037.png
+d038	A	34	द्विन्यङ्गुलो- (sic; the conjunct shows न्य, not त्र्य)	compare/crops/d038.png
+d040	B	35	तथेध्मांशिने (न with e-stroke; letters spaced)	compare/crops/d040.png
+d039	A	35	स्वङ्काशांश- (no anusvāra after ङ्का; aṅka-āśā)	compare/crops/d039.png
+d041	A	36	समनिष्कमैव (no r-stroke in ष्क; sic)	compare/crops/p36a.png
+d042	B	36	no daṇḍa after गलमञ्चकानाम् (line ends without one)	compare/crops/p36a.png
+d043	A	36	तच्छोपितं (प)	compare/crops/p36a.png
+d044	A	36	विद्यादङ्घ्र्युच्चमास्मिन् (ā after म; sic)	compare/crops/p36a.png
+d045	B	36	the kḷpta ligature: क with the vocalic-ḷ sign (Unicode ॢ), not ल्+ृ	compare/crops/d045.png
+d046	B	36	same ligature as d045	compare/crops/p36b.png
+d047	B	36	निजपीठिकोर्ध्वे (e-stroke)	compare/crops/p36c.png
+d048	A	36	दण्डोप्य- (no avagraha printed; footnote figure 3 over ण्डो)	compare/crops/p36c.png
+d049	B	36	दारुकॢप्तौ: the same kḷpta ligature as vv. 22-23 (A कृत्यौ misread)	compare/crops/d049.png
+d050	B	36	रसताति- (ā after त)	compare/crops/d050.png
+d051	B	37	same kḷpta ligature as d045	compare/crops/p36b.png
+d052	B	37	व्याससततां	compare/crops/d052.png
+d053	B	38	अर्पयेत printed without virāma	compare/crops/d053.png
+d054	B	38	नदुपरि as printed (sic, for तदुपरि)	compare/crops/d054.png
+d055	B	38	दण्डोच्छ्र्याङ्घ्र्यूनित (ya-phalā under छ्र)	compare/crops/d055.png
+d056	A	39	विलसत्तुलोलु- (o-stroke over ल)	compare/crops/d056.png
+d058	B	40	पुनरग्रेधान्याम् (e-stroke; footnote figure 2 over ग्रे, variant ग्रच)	compare/crops/d058.png
+d060	B	40	कल्पिताशिखा- (ā after त)	compare/crops/d060.png
+d059	B	40	ह्न्य: the ligature is ह over न (as in वह्न्यन्त, d005): वह्न्य-ब्ध्यंश = vahni (3) and abdhi (4)	compare/crops/d059.png
+d061	B	40	कल्पिताशिखा (second occurrence, same as d060)	compare/crops/d061.png
+d077	A	51	शुभं भूयात्। below the closing colophon is printer's matter (out of scope per PROTOCOL); not part of the text	compare/crops/d077.png
+d062	B	42	गेहतारार्धमा- (repha over ध; half the house width)	compare/crops/d062.png
+d057	B	39	space printed between ? and ) in the editor's query (प्र ? )	compare/crops/d057.png
+d063	B	42	यावदृत्वङ्गुलम्: the glyph is दृ (ṛ-hook under द, as in d006), i.e. yāvad ṛtv-aṅgulam (6 aṅgulas)	compare/crops/d063.png
+d064	B	44	च्चरममपि: the printed ligature is च्च (cf. च्च in d065 line), read चरममपि after च	compare/crops/d064.png
+d065	split	44	त्रिभक्ते (A) and शरागिरि- (B; ā after र)	compare/crops/d065.png
+d066	B	44	वह्निभागं (ह्नि ligature)	compare/crops/d066.png
+d067	B	44	खनेच्चाम्बु-: the ligature is च्च (stained; same shape as in d064), not त्त्व	compare/crops/d067.png
+d068	B	44	माद्यङ्गघनाद् (ङ्ग, no घ्रि)	compare/crops/d068.png
+d071	A	47	उचितयौन्योदिभिः as printed (sic; au-stroke over य, o-stroke over न्य)	compare/crops/d071.png
+d069	B	45	भुवङ्गमपतङ्गाढ्यौ (व, not ज; sic)	compare/crops/d070.png
+d072	A	47	चैकैवेच्छाति (ā after छ; sic)	compare/crops/d072.png
+d070	B	45	स्वेष्टायामो- (स्वे; no त्त्व)	compare/crops/d070.png
+d074	A	48	स्तम्भलुपादयः (द + य with an ai-like stroke over य: read दयः; the stroke is the footnote-free ornament of य, doubtful)	compare/crops/d074.png
+d073	A	47	कुट्टिमोर्ध्वं (anusvāra dot over the repha; not an e-stroke)	compare/crops/d073.png
+d076	B	51	सुचिरमाधिवसेत् (ā after म; sic)	compare/crops/d076.png
+d075	B	48	रष्ट्यङ्का- (ष्ट्य conjunct)	compare/crops/d075.png

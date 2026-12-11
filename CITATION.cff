@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this transcription, please cite it as below."
+title: "Manuṣyālayacandrikā: the 1917 Trivandrum Sanskrit Series print (TSS LVI), transcribed letter by letter from the page images"
+version: "0.9"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+authors:
+  - family-names: Svensson
+    given-names: Cory
+    email: C.J.Svensson@proton.me
+    orcid: "https://orcid.org/0009-0007-1628-6065"
+type: dataset
+keywords: [Sanskrit, Manuṣyālayacandrikā, Vāstuśāstra, Kerala architecture, house building, Trivandrum Sanskrit Series, transcription]
