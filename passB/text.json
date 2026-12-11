@@ -2281,5 +2281,108 @@
   "notes": [
    "Ends with ॥ without number (verse 26). A library stamp overlaps the lower right corner (not transcribed)."
   ]
+ },
+ {
+  "n": 142,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "एकं स्याद् यदि दक्षिणं गृहमुभे चेत् तच्च पाश्चात्त्यकं\nते सौम्यं च गृहत्रिके गृहचतुष्के प्राच्यमेतानि च ।\nवाञ्छन्ति क्वचिदेकमेव भवनं यद्यत्र पाश्चात्त्यकं\nचेष्टं गेहयुगादिनिर्मितिविधौ प्रागुक्तवत् कल्प्यताम् ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 27)."
+  ]
+ },
+ {
+  "n": 143,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "प्राक्शालारहितं गृहत्रिकमथो सुक्षेत्रमत्यृद्धिदं\nचुल्लीदक्षिणमन्दिरेण रहितं तद् वित्तहानिप्रदम् ।\nध्वंसः पश्चिमशालया विरहितं पुत्रक्षयारिप्रदं\nसौम्योनं तु हिरण्य[1]नाभमिति तद् वित्तप्रदं सर्वदा ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [
+   "[1] 'नाभिरिति' क. ख. पाठः."
+  ],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 28). Figure 1 above ना of नाभमिति."
+  ]
+ },
+ {
+  "n": 144,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "प्राक्पाश्चात्त्यविहीनके कलहमुद्वेगं च [2]कौन्त्राभिधे\nयाम्योदग्रहितेऽर्थसिद्धिरुदिता सिद्धार्थकाख्ये द्विके ।\nप्रागादिद्वितयोनिते क्रमवशान्मृत्युं भयं विक्रमं\nचार्तिं प्रवदन्त्यतः क्रमवशाद् याम्यादिकं कल्पयेत् ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [
+   "[2] 'कोपाग्नि' ग. पाठः."
+  ],
+  "uncertain": [
+   "कौन्त्राभिधे: figure 2 stands above कौ (passB/crops/p32_kaunt.png).",
+   "Footnote 2 reading: read 'कोपाग्नि'; the last akṣara could be 'सि' or 'मि' (passB/crops/p32_fn2.png). The footnote's figure is printed like १ in the scan; taken as २."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 29)."
+  ]
+ },
+ {
+  "n": 145,
+  "kind": "colophon",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां गृहाणामिष्टदीर्घपरिणाहदीर्घ-\nविस्तारशालाभेदादिनिर्णयो नाम\nचतुर्थोऽध्यायः ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Followed by a short rule."
+  ]
+ },
+ {
+  "n": 146,
+  "kind": "heading",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "अथ पञ्चमोऽध्यायः ।",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 147,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "1",
+  "deva": "कुर्याद् गृहाय कृतवास्तुपदं समस्तं\nमातङ्गभास्करनृपाङ्गुलमात्रतुङ्गम् ।\nबाह्यान्तराङ्गणगतान् गमनाय मध्य-\nनिम्नत्वदोषविरहाय च मृच्छिलाद्यैः ॥ १ ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [
+   "नृपाङ्गुल: a stain covers ङ्गुल (passB/crops/p32_pada.png)."
+  ],
+  "notes": [
+   "A stain lies over the middle of lines 1-3."
+  ]
  }
 ]
