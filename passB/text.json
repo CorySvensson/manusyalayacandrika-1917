@@ -3522,7 +3522,8 @@
   "footnotes": [],
   "uncertain": [],
   "notes": [
-   "Ends with ॥ without number (verse 2)."
+   "Ends with ॥ without number (verse 2).",
+   "A caret-like mark below अङ्घ्रि in line 2 (printer's mark), not transcribed."
   ]
  },
  {
@@ -3547,14 +3548,14 @@
   "kind": "verse",
   "chapter": 7,
   "printed_number": null,
-  "deva": "नीप्रव्यासे विभक्ते शरगिरिनवभिः सर्वतो वह्निभागं\nनीप्रस्थानाद् वितानादुपरि तदुचितं कोटिकर्णाध्वनात्र ।\nनीत्वा नीप्रं लुपासु स्वयमिह विधिना धूलिकारोधयोग्यं\nकृत्वा वायव्यहोमाद्यवहितहृदयः कारुभिः कल्पयेत् तत् ॥",
+  "deva": "नीप्रव्यासे विभक्ते शरागिरिनवभिः सर्वतो वह्निभागं\nनीप्रस्थानाद् वितानादुपरि तदुचितं कोटिकर्णाध्वनात्र ।\nनीत्वा नीप्रं लुपासु स्वयमिह विधिना धूलिकारोधयोग्यं\nकृत्वा वायव्यहोमाद्यवहितहृदयः कारुभिः कल्पयेत् तत् ॥",
   "scan_page": [
    44
   ],
   "printed_page": "36",
   "footnotes": [],
   "uncertain": [
-   "शरगिरि: the i-mātrā stem of गि stands close after र and could be mistaken for ā (शरा-); read शरगिरि (passB/crops/p44_sara.png)."
+   "शरागिरि: printed so (passB/crops/p44_sara2.png); metre and sense suggest शरगिरि; kept as printed."
   ],
   "notes": [
    "Ends with ॥ without number (verse 4)."

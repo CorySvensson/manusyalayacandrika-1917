@@ -23,3 +23,4 @@
 - Self-check, record 195: "ग्रेघान्याम्" -> "ग्रेधान्याम्" (self-check crop p40_dhanya: ध).
 - Self-check, record 197: "कोटिलुपाग्रकल्पितशिखा" -> "कोटिलुपाग्रकल्पिताशिखा" (self-check crop p40_kalpita: long ā).
 - Self-check, record 197: "लुपाग्रकल्पितशिखा तस्मा" -> "लुपाग्रकल्पिताशिखा तस्मा" (self-check p40: long ā in line 3 as well).
+- Self-check, record 218: "शरगिरि" -> "शरागिरि" (self-check crop p44_sara2: शरा clearly printed).
