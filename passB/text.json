@@ -497,5 +497,123 @@
   "notes": [
    "Ends with ॥ without number (verse 30)."
   ]
+ },
+ {
+  "n": 32,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "31",
+  "deva": "सङ्कीर्णरूपा वसुधात्र वर्णैर्गन्धै रसैश्चाखिलवर्जनीया ।\nएनामनालक्षितवर्णचिह्नां नक्तं परीक्षेत निमित्ततश्च ॥ ३१ ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Running head of this page already reads द्वितीयोऽध्यायः (chapter 2 begins lower on the page)."
+  ]
+ },
+ {
+  "n": 33,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "क्ष्मां खात्वामघटं निधाय भृतधान्यं वर्धमानं मुखे\nकृत्वासिच्य घृतं निशासु सितरक्तापीतकृष्णा दशाः ।\nविप्रादिक्रमतः प्रदीप्य विधिवन्नीते मुहूर्ते ज्वलेद्\nवर्त्तिर्यस्य धरास्य तासु सकलास्विद्धासु सर्वोचिता ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 32)."
+  ]
+ },
+ {
+  "n": 34,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "भूगर्ते जलपूरितेऽत्र विधिवद् द्रोणादिपुष्पं क्षिपेत्\nप्रादक्षिण्यगतिः शुभं सुमनसां यद्यन्यथा निन्दितम् ।\nपुष्पो दिक्ष्वथ संस्थिते सति शुभं कोणेषु चेन्निन्दितं\nज्ञात्वेत्यादिशुभाशुभान्यथ समीकुर्यात् क्ष्मां सूक्ष्मधीः ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "footnotes": [],
+  "uncertain": [
+   "पुष्पो: printed with o-mātrā, kept as printed."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 33)."
+  ]
+ },
+ {
+  "n": 35,
+  "kind": "colophon",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां भूपरीक्षापरिग्रहो नाम\nप्रथमोऽध्यायः ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Followed by a short rule."
+  ]
+ },
+ {
+  "n": 36,
+  "kind": "heading",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "अथ द्वितीयोऽध्यायः ।",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 37,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "1",
+  "deva": "यन्त्रेणावनतादिना च निपुणो यद्वाम्बुसम्पूरणे-\nनोर्वीं चारु समीकरोत्वथ दृढं शङ्कुं करार्धायतम् ।\nमूले द्व्यङ्गुलविस्तृतः क्रमवशादग्रे तदर्धोन्मित-\nव्यासं वृत्ततरं सरोजमुकुलाकाराग्रमाकल्पयेत् ॥ १ ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "footnotes": [],
+  "uncertain": [
+   "A dark mark stands above-left of द्व्यङ्गुल (passB/crops/p15_mule.png); probably a speck, possibly the footnote figure 1 (see next record)."
+  ],
+  "notes": []
+ },
+ {
+  "n": 38,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "2",
+  "deva": "शङ्कुदीर्घयुगसम्मितसूत्रेणाकलय्य परिवृत्य सुवृत्तम् ।\nवृत्तमध्यमवधार्य सुसूक्ष्मं शङ्कुमत्र तु दृढं निवेशयेत् * ॥२॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "footnotes": [
+   "[1] 'प्य' क. पाठः.",
+   "* इह स्वागतारथोद्धतयोरुपजातिः ।"
+  ],
+  "uncertain": [
+   "Footnote 1: no figure 1 is visible in the text of this page; attached here on the assumption that it refers to आकलय्य (variant आकल्प्य). Position not marked in deva for that reason (passB/crops/p15_sanku.png)."
+  ],
+  "notes": [
+   "शङ्कु in line 1 printed with a gap between श and ङ्कु (spacing only).",
+   "Asterisk after निवेशयेत् refers to the second footnote (metre note), printed below a second rule."
+  ]
  }
 ]
