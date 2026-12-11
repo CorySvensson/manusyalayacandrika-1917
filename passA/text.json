@@ -3147,5 +3147,111 @@
   "notes": [
    "ends ॥ with no printed number (9): the roof boss (kūṭa) with iron pins"
   ]
+ },
+ {
+  "n": 198,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "10",
+  "deva": "घुर्घूरप्रसवोपमोऽष्टनृपकोणो वा तथा वर्तुलः\nसम्फुल्लाब्जयुतोऽथवाथ गुलिकारूपः स्वमध्यादधः।\nविस्तारद्विगुणायतस्तदुरगाद्यंशोनदीर्घोऽथवा\nकूटोऽब्ध्यादियवोत्थपत्रविलसन्मध्यप्रदेशो भवेत् ॥१०॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "33",
+  "footnotes": [],
+  "uncertain": [
+   "घुर्घूर: read as printed"
+  ],
+  "notes": []
+ },
+ {
+  "n": 199,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "11",
+  "deva": "प्रायः सर्वलुपाघनोन्मितपरीणाहं करोतूत्तर-\nव्यासप्रायततं तथाङ्गुलकृतैर्योन्यादिभिः संयुतम्।\nपट्टं कोटिलुपावितानसदृशायामं लुपासङ्गम-\nस्थानं पत्रपदोर्ध्वमित्थमुदितं कूटस्वरूपादिकम् ॥ ११ ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "33",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 200,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "12",
+  "deva": "आयतचतुरश्रगृहे विकृतिलुपा वंशबद्धकूटगताः।\nवंशस्थाग्रास्त्वन्याः प्रकृतिलुपाः कीलिता ह्ययःकीलैः ॥ १२॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "33",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 201,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "13",
+  "deva": "वंशाग्रमूलशिखया यदि कूटपार्श्व-\nरन्ध्रप्रवेशकृतसन्धिरिहाजयुद्धः।\nआधारभेदकृतसन्धिवशेन कूट-\nस्याधोगतं भवति मूलमिहापि नित्यम् ॥ १३ ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "33",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ajayuddha ('goat-fight') = the name of a ridge joint"
+  ]
+ },
+ {
+  "n": 202,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "14",
+  "deva": "मुखसहितायतभवने मुखपर्यन्तायतो भवेद् वंशः।\nगेहवदेव मुखानामुत्तरमूलाग्रयोगविधिनियमः ॥ १४ ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "33",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 203,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "15",
+  "deva": "मूलप्रदेशविलसत्कबलीसुलग्न-\nवंशाग्रमूलपरिकीलितदारुकीलः।\nवंशावलम्बितवशादयमूर्ध्वमूलः\nकूटो यथोर्ध्वमवलम्बितबालकूटः ॥ १५ ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "33",
+  "footnotes": [],
+  "uncertain": [
+   "printed number partly broken (१५)"
+  ],
+  "notes": []
+ },
+ {
+  "n": 204,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": null,
+  "deva": "सर्वत्रेष्टाब्ध्यश्रे तिर्यगधः कल्पितात्र रेखा या।\nसा हि भुजाथोर्ध्वाग्रा कोटिः स्यात् कोणगामिनी कर्णः ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "33",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (16): base (bhujā), upright (koṭi) and diagonal (karṇa) of the roof triangle"
+  ]
  }
 ]
