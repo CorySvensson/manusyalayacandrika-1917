@@ -2229,5 +2229,105 @@
   "notes": [
    "ends ॥ with no printed number (26); a library stamp (CENTRAL ARCHAEOLOGICAL ...) overlaps the lower right margin, not the text"
   ]
+ },
+ {
+  "n": 142,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "एकं स्याद् यदि दक्षिणं गृहमुभे चेत् तच्च पाश्चात्त्यकं\nते सौम्यं च गृहत्रिके गृहचतुष्के प्राच्यमेतानि च।\nवाञ्छन्ति क्वचिदेकमेव भवनं यद्यत्र पाश्चात्त्यकं\nचेष्टं गेहयुगादिनिर्मितिविधौ प्रागुक्तवत् कल्प्यताम् ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (27)"
+  ]
+ },
+ {
+  "n": 143,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "प्राक्शालारहितं गृहत्रिकमथो सुक्षेत्रमत्यृद्धिदं\nचुल्लीदक्षिणमन्दिरेण रहितं तद् वित्तहानिप्रदम्।\nध्वंसः पश्चिमशालया विरहितं पुत्रक्षयारिप्रदं\nसौम्योनं तु हिरण्यना[1]भमिति तद् वित्तप्रदं सर्वदा ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [
+   "[1] 'नाभिरिति' क. ख. पाठः."
+  ],
+  "uncertain": [
+   "footnote figure 1 placed above ना of हिरण्यनाभम्"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (28); the triple-hall houses named by the missing hall: sukṣetra, cullī, dhvaṃsa, hiraṇyanābha"
+  ]
+ },
+ {
+  "n": 144,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "प्राक्पाश्चात्त्यविहीनके कलहमुद्वेगं च को[2]नाभिधे\nयाम्योदग्रहितेऽर्थसिद्धिरुदिता सिद्धार्थकाख्ये द्विके।\nप्रागादिद्वितयोनिते क्रमवशान्मृत्युं भयं विक्रमं\nचार्थार्तिं प्रवदन्त्यतः क्रमवशाद् याम्यादिकं कल्पयेत् ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [
+   "[2] 'कोपाभि' ग. पाठः."
+  ],
+  "uncertain": [
+   "कोनाभिधे: second akṣara read ना"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (29)"
+  ]
+ },
+ {
+  "n": 145,
+  "kind": "colophon",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां गृहाणामिष्टदीर्घपरिणाहदीर्घ-\nविस्तारशालाभेदादिनिर्णयो नाम\nचतुर्थोऽध्यायः ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 146,
+  "kind": "heading",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "अथ पञ्चमोऽध्यायः।",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 147,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "1",
+  "deva": "कुर्याद् गृहाय कृतवास्तुपदं समस्तं\nमातङ्गभास्करनृपाङ्गुलमात्रतुङ्गम्।\nबाह्यान्तराङ्गणगतान् गमनाय मध्य-\nनिम्नत्वदोषविरहाय च मृच्छिलाद्यैः ॥ १ ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "24",
+  "footnotes": [],
+  "uncertain": [
+   "नृपाङ्गुल: a stain over ङ्गु"
+  ],
+  "notes": []
  }
 ]
