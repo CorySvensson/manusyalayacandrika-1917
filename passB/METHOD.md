@@ -19,3 +19,4 @@
 - Self-check, record 141: "कश्चिच्चतुःशाल" -> "क्वचिच्चतुःशाल" (self-check crop p31_kvacit: क्व ligature, not कश्).
 - Self-check, record 150: footnote read 'न्तर्वितौ' (was 'न्तर्विते').
 - Self-check, record 158: "द्व्यङ्गुलोच्चोनितम्" -> "द्वित्र्यङ्गुलोच्चोनितम्" (self-check crop p34_dvitrya: द्वि + त्र्य).
+- Self-check: the कॢप्त ligature (scan pp. 36-37, 46) shows no separate प; kept as कॢप्त and flagged in record 168.
