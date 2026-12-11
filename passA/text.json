@@ -4046,5 +4046,105 @@
   "notes": [
    "signature mark G and library stamp number 9517 at the foot of the page (not text)"
   ]
+ },
+ {
+  "n": 253,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "39",
+  "deva": "राज्ञां धामनि भूसुरस्थितिगृहं नित्यार्चनायाङ्गणे\nशर्वेन्द्राग्निजलेशदिक्षु कुलदैवार्चाप्रतिष्ठादि च।\nप्रासादादिविधानमीशसुरनाथाग्न्यन्तकाशागतं\nकेतूत्थं वृषजं करोतु च निर्ऋत्यादौ क्रमाच्छ्रेयसे ॥ ३९ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "shrines for the family deity inside a king's house"
+  ]
+ },
+ {
+  "n": 254,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "40",
+  "deva": "सेवितकुलदैवतधामेशनिर्ऋत्यादिके तु वृषजं स्यात्।\nगृहपुरपत्तननगरग्रामादावभिमुखा भवन्ति तदा ॥ ४० ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 255,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "निरङ्गसाङ्गादिविभिन्नगेहप्रतिष्ठिता याः प्रतिमास्तु तासाम्।\nचलाचलत्वोभयभेदतस्तत्क्रियावशाच्चापि भवेद् विशेषः ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (41)"
+  ]
+ },
+ {
+  "n": 256,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "42",
+  "deva": "सौख्यार्थं धरणीभृतां मणिगृहं मित्रे विहारोऽनिले\nव्यायामोऽर्गलके तथैव निर्ऋतौ स्नानादि पर्जन्यके।\nइन्द्रे तोयपतौ च भुक्तिनिलयं नृत्तादि गान्धर्वके\nशस्त्राद्यं निर्ऋतौ गृहक्षतपदे प्राच्ये च शय्यागृहम् ॥ ४२ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "rooms of a king's palace by vāstu square: exercise hall, bath, dining, dance, armoury, bedroom"
+  ]
+ },
+ {
+  "n": 257,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "दण्डान्तं समतीत्य वप्रमुदितं मृद्भिः शिलाद्यैस्तथा\nश्रेष्ठं तत् परिखा तु मध्यममते शाखावृतिश्चाधमम्।\nतत्पानादिषु कण्टकिद्रुमलता ग्राह्याश्च वेण्वादयः\nकुर्याद् द्रव्यवशादिहैकमुदितान् वृक्षांश्च दिक्षु क्रमात् ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [
+   "तत्पानादिषु as printed (तत्स्थानादिषु?)"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (43): the boundary wall, moat or hedge"
+  ]
+ },
+ {
+  "n": 258,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "44",
+  "deva": "एवं निर्माप्य गेहं प्रथममिह वृतस्तन्त्रिवर्यस्तदन्ते\nतत्कर्तॄन् शिल्पिनस्तान् वलयमणिलसत्कुण्डलाद्यैर्य[1]थेष्टम्।\nसन्तोष्यापाद्य चैतत् स्वयमपि यजमानेन सम्यङ्मुहूर्ते\nगत्वा तद्वास्तुपूजाद्यखिलशुभविधिं साधु कुर्वीत तस्मिन् ॥४४॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [
+   "[1] 'मा ।' क. पाठः."
+  ],
+  "uncertain": [
+   "footnote figure 1 placed by sense at यथेष्टम्; a stain over the end of line 2"
+  ],
+  "notes": [
+   "rewarding the builders; the house-entering rites"
+  ]
  }
 ]
