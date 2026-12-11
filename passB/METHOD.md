@@ -28,3 +28,19 @@
 - Self-check, record 224: "स्त्वेष्टायामो" -> "स्वेष्टायामो" (self-check p45: स्वे).
 - Self-check, record 232: "सम्प्रकॢप्त" -> "सम्प्रक्लृप्त" (self-check crop p46_klpta: क + लृ + प्त printed separately).
 - Self-check, record 232: "रससप्तांशकात्तायतं" -> "रससप्तादंशकात्तायतं" (self-check crop p46_sapta: ता + द with a hook below, then ंश).
+- Self-check, record 259: "सुचिरमधिवसेत्" -> "सुचिरमाधिवसेत्" (self-check p51: long ā printed; kept as printed).
+
+## Page extent
+- Scan pp. 1-8: title pages, preface and front matter (out of scope). The text of the work runs on scan pp. 9-51 (printed pp. 1-43); scan pp. 52-56 are back matter (out of scope).
+
+## Reading
+- Each page rendered at 300 dpi (tools/render.sh), cut into 3-4 overlapping half-size strips (tools/strips_b.py) and read by eye; doubtful places re-read from 400-dpi crops (tools/crop_b.sh, kept in passB/crops/).
+- Self-check: every page re-read against its records from two half-page images (tools/check_b.py); corrections applied with tools/fix_b.py and logged above.
+- Footnote figures that could not be located in the text (scan pp. 15, 20, 31, 35, 36) are attached provisionally to the verse that the variant evidently concerns, with a note in "uncertain".
+- The second DLI scan was not consulted.
+
+## Result
+- 260 records: 7 headings (title + chapters 2-7 'atha ... adhyāyaḥ'; the title record stands for chapter 1, which has no separate 'atha prathamo 'dhyāyaḥ' heading), 7 colophons (the last includes the work's closing line and 'शुभं भूयात्'), 246 verses.
+- Verses per chapter: 1: 33, 2: 32, 3: 43, 4: 29, 5: 40, 6: 24, 7: 45. In every chapter the printed numbers equal the verse's position (153 verses numbered, 93 unnumbered); no gaps.
+- 142 uncertainty notes in 111 records.
+- End: 2026-12-11T14:58-05:00
