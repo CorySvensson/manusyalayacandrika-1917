@@ -20,3 +20,6 @@
 - Self-check, record 150: footnote read 'न्तर्वितौ' (was 'न्तर्विते').
 - Self-check, record 158: "द्व्यङ्गुलोच्चोनितम्" -> "द्वित्र्यङ्गुलोच्चोनितम्" (self-check crop p34_dvitrya: द्वि + त्र्य).
 - Self-check: the कॢप्त ligature (scan pp. 36-37, 46) shows no separate प; kept as कॢप्त and flagged in record 168.
+- Self-check, record 195: "ग्रेघान्याम्" -> "ग्रेधान्याम्" (self-check crop p40_dhanya: ध).
+- Self-check, record 197: "कोटिलुपाग्रकल्पितशिखा" -> "कोटिलुपाग्रकल्पिताशिखा" (self-check crop p40_kalpita: long ā).
+- Self-check, record 197: "लुपाग्रकल्पितशिखा तस्मा" -> "लुपाग्रकल्पिताशिखा तस्मा" (self-check p40: long ā in line 3 as well).

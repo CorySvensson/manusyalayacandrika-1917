@@ -3141,8 +3141,7 @@
    "[1] 'दस्थितो' ख. पाठः."
   ],
   "uncertain": [
-   "Figure 1 taken to be the mark above द of क्वचिदन्वितो (looks like an anusvāra/figure).",
-   "चन्द्रादिग्: printed चन्द्रादिग (no virāma visible)."
+   "Figure 1 taken to be the mark above द of क्वचिदन्वितो (looks like an anusvāra/figure)."
   ],
   "notes": [
    "Ends with ॥ without number (verse 4)."
@@ -3185,7 +3184,7 @@
   "kind": "verse",
   "chapter": 6,
   "printed_number": null,
-  "deva": "कार्या लुपाश्चोत्तरपट्टिकोर्ध्वे कूटाहिताग्रा विकृताः समस्ताः ।\nपार्श्वाहितास्ताः खलु निर्विकारा निवेशिताग्राः पुनर[2]ग्रेघान्याम् ॥",
+  "deva": "कार्या लुपाश्चोत्तरपट्टिकोर्ध्वे कूटाहिताग्रा विकृताः समस्ताः ।\nपार्श्वाहितास्ताः खलु निर्विकारा निवेशिताग्राः पुनर[2]ग्रेधान्याम् ॥",
   "scan_page": [
    40
   ],
@@ -3221,13 +3220,15 @@
   "kind": "verse",
   "chapter": 6,
   "printed_number": null,
-  "deva": "कूटः कोटिलुपाग्रकल्पितशिखासम्प्राप्तपार्श्वावटः\nपार्श्वाक्रान्तलुपाग्ररन्ध्रनिहितायःकीलसङ्कीलितः ।\nआधारोऽस्य लुपाग्रकल्पितशिखा तस्मादधो मूल ए-\nवोक्तोऽसौ विकृता लुपाश्च सकला गेहे समाब्ध्यश्रके ॥",
+  "deva": "कूटः कोटिलुपाग्रकल्पिताशिखासम्प्राप्तपार्श्वावटः\nपार्श्वाक्रान्तलुपाग्ररन्ध्रनिहितायःकीलसङ्कीलितः ।\nआधारोऽस्य लुपाग्रकल्पिताशिखा तस्मादधो मूल ए-\nवोक्तोऽसौ विकृता लुपाश्च सकला गेहे समाब्ध्यश्रके ॥",
   "scan_page": [
    40
   ],
   "printed_page": "32",
   "footnotes": [],
-  "uncertain": [],
+  "uncertain": [
+   "Line 1: the type of शिखासम्प्राप्त is damaged: ख shows a stroke below (like ख्व/ख्न) and the प्त of सम्प्राप्त is broken into a vertical bar + त (passB/crops/p40_kalpita.png); read शिखासम्प्राप्त."
+  ],
   "notes": [
    "Ends with ॥ without number (verse 9)."
   ]
