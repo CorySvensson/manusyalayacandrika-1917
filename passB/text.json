@@ -3507,5 +3507,119 @@
    "तदङ्घ्र्यग्रेषु and अङ्घ्रिसमुच्छ्रयात्: each has a caret-like mark below the line (printer's correction mark?), not transcribed."
   ],
   "notes": []
+ },
+ {
+  "n": 216,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "विस्तारे पुनरुत्तरस्य दशधा भक्ते रसाद्यष्टदिग्-\nभागैर्वोत्तरतारतोऽङ्घ्रिरहितं वाद्र्यंशितेऽग्न्यंशकैः ।\nविस्तारं प्रकरोतु नीप्रफलकस्यैतत्त्रिभागं घनं\nविस्तारे शरभाजितेऽपि च घनं द्वाभ्यां प्रकुर्यात् क्वचित् ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "35",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 2)."
+  ]
+ },
+ {
+  "n": 217,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "नीप्रव्यासे शरांशिन्यथ तदुभयतस्तूर्ध्वपट्टं तलं च\nद्वाभ्यामेकेन पट्टं चरममपि विधेयं तथा षड्विभक्ते ।\nद्वाभ्यां तस्योर्ध्वपट्टं त्रिभिरपि च तलं स्यादधः पट्टमेके-\nनैवं वा नागभक्ते ज्वलननिगमभूम्यंशतः कल्पनीयाः ॥",
+  "scan_page": [
+   43,
+   44
+  ],
+  "printed_page": "35-36",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Page break after line 2. Ends with ॥ without number (verse 3)."
+  ]
+ },
+ {
+  "n": 218,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "नीप्रव्यासे विभक्ते शरगिरिनवभिः सर्वतो वह्निभागं\nनीप्रस्थानाद् वितानादुपरि तदुचितं कोटिकर्णाध्वनात्र ।\nनीत्वा नीप्रं लुपासु स्वयमिह विधिना धूलिकारोधयोग्यं\nकृत्वा वायव्यहोमाद्यवहितहृदयः कारुभिः कल्पयेत् तत् ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "36",
+  "footnotes": [],
+  "uncertain": [
+   "शरगिरि: printed शरागिरि? the first word reads शरगिरिनवभिः with a long-looking र; read शर."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 4)."
+  ]
+ },
+ {
+  "n": 219,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "5",
+  "deva": "मनुयवचतुरश्रं द्व्यङ्गुलं तत्र तु द्वि-\nद्वययवपरिवृद्ध्या त्र्यङ्गुलान्तं क्रमेण ।\nवलयमिति मुनीन्द्रैः षड्विधं दर्शितं ते-\nष्विह विहितलुपौचित्येन तत् कल्पनीयम् ॥ ५ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "36",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 220,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "6",
+  "deva": "तत्र सप्तदशभिर्यवैः स्मृता पट्टिकाविततिरङ्कसम्मितैः ।\nतद्घनं घनपदोनमन्तरं सन्दधीत च लुपासु कीलकैः ॥ ६ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "36",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 221,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "7",
+  "deva": "लोष्टैराच्छाद्यते चेदखिलनिलयने पट्टिकाप्रस्तरः स्यात्\nतत्स्थाने क्वापि कार्योऽपि च घनफलकाप्रस्त[1]रो बद्धकीलः ।\nलोष्टाधाराय किञ्चित् तलमपि च खनेच्चाम्बुसन्धारणार्थं\nताम्रैराच्छाद्यते चेन्न तु तलरचना देवगेहादिकेषु ॥ ७ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "36",
+  "footnotes": [
+   "[1] 'रे' ख. पाठः."
+  ],
+  "uncertain": [
+   "Figure 1 stands above रो of प्रस्तरो.",
+   "चाम्बु: stained."
+  ],
+  "notes": []
+ },
+ {
+  "n": 222,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "8",
+  "deva": "शिरःप्रदेशस्त्वभिधानमुक्तं वेश्माख्यपुंसस्तदधोमुखं स्यात् ।\nमासूरतुङ्गार्धपदोनितं तद्विस्तारमाद्यङ्गघनाद् घनं च ॥ ८ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "36",
+  "footnotes": [],
+  "uncertain": [
+   "वेश्म: ligature read श्म."
+  ],
+  "notes": []
  }
 ]
