@@ -312,5 +312,87 @@
   "notes": [
    "Ends with ॥ without number (verse 19)."
   ]
+ },
+ {
+  "n": 21,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "20",
+  "deva": "प्रवासदा मध्यनता धरित्री\nमध्योन्नता वित्तसुखादिहन्त्री ।\nवह्न्यादिवाय्वन्तनता धरित्री\nप्रायेण दारिद्र्यफलप्रदा स्यात् ॥ २० ।",
+  "scan_page": [
+   12,
+   13
+  ],
+  "printed_page": "4-5",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Page break after line 2.",
+   "The number is closed by a single daṇḍa as printed (॥ २० ।)."
+  ]
+ },
+ {
+  "n": 22,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "मध्योच्चायां धरित्र्यां प्रथममथ गृहे कल्पिते स्याद् दशाब्दं\nवृद्धिः प्रागुन्नतायामपि हुतवहयाम्योन्नतायां शताब्दम् ।\nसाहस्राब्दं निर्ऋत्युन्नतधरणितले वारुणे स्यात् तदर्धं\nशेषास्वर्काष्टषट्काः शरद इह ततः स्वोक्तरूपं फलं स्यात् ॥",
+  "scan_page": [
+   13
+  ],
+  "printed_page": "5",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 21)."
+  ]
+ },
+ {
+  "n": 23,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "पूर्वस्यां वकुलो वटश्च शुभदोऽवाच्यां तथोदुम्बर-\nश्चिञ्चा चाम्बुपतौ तु पिप्पलतरुः सप्तच्छदोऽपि स्मृतः ।\nकौबेर्यां दिशि नागसंज्ञिततरुः प्लक्षश्च संशोभनाः\nप्राच्यादौ तु विशेषतः पनसपूगौ केरचूतौ क्रमात् ॥",
+  "scan_page": [
+   13
+  ],
+  "printed_page": "5",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 22)."
+  ]
+ },
+ {
+  "n": 24,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "23",
+  "deva": "अश्वत्थोऽग्निभयं करोति बहुधा प्लक्षः प्रमादप्रदो\nन्यग्रोधः परशस्त्रपातमुदरव्याधिं तथोदुम्बरः ।\nसम्प्रोक्तप्रतिदिक्स्थितास्त्वपि च ते चान्ये सुवर्णात्मका-\nश्छेद्या मन्दिरतस्तरूच्चयुगसीमाभ्यन्तरस्था यदि ॥ २३ ॥",
+  "scan_page": [
+   13
+  ],
+  "printed_page": "5",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 25,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "[1]स्थाप्या मन्दिरपार्श्वपृष्ठदिशि तु श्रीवृक्षबिल्वाभया\nव्याधिघ्नामलकीसुरद्रुमपलाशाशोकमालेयकाः ।\nपुन्नागासनचम्पकाश्च खदिरस्तद्वत् कदल्यादयो\nजातीनागलतादयोऽपि सकलाः सर्वत्र संशोभनाः ॥",
+  "scan_page": [
+   13
+  ],
+  "printed_page": "5",
+  "footnotes": [
+   "[1] 'शस्ता म' ग. पाठः."
+  ],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 24). Footnote figure stands at the head of स्थाप्या (passB/crops/p13_chedya.png)."
+  ]
  }
 ]
