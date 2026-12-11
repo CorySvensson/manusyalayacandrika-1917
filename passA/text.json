@@ -613,5 +613,79 @@
   "notes": [
    "the * note on metre is an editor's note (edition matter)"
   ]
+ },
+ {
+  "n": 39,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "3",
+  "deva": "शङ्कुच्छायाग्रभागे त्ववहितहृदयो वृत्तलग्नेऽङ्कयित्वा\nप्राह्णान्ते पश्चि(मस्यां ? मायां) दिशि तदितरदिश्येवमेवापराह्णे।\nपाश्चात्त्येऽन्येद्युरप्यङ्कनमपि च विधायाङ्कयोरेतयोर-\nप्यन्तर्भागत्रिभागे नयतु गतदिनाङ्कं तदेवेह सूक्ष्मम् ॥ ३ ॥",
+  "scan_page": [
+   16
+  ],
+  "printed_page": "8",
+  "footnotes": [],
+  "uncertain": [
+   "पश्चि(मस्यां ? मायां): the editor's bracketed alternatives with a query, printed in the text line; transcribed as printed"
+  ],
+  "notes": []
+ },
+ {
+  "n": 40,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "4",
+  "deva": "पूर्वापरेद्युः प्रभवाङ्कयुग्ममेवं सुसूक्ष्मं परिकल्पितं यत्।\nतदङ्कयुग्माहितसूत्रमेव पूर्वापराशाप्रभवं सुसूक्ष्मम् ॥ ४ ॥",
+  "scan_page": [
+   16
+  ],
+  "printed_page": "8",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 41,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "5",
+  "deva": "एवं क्षेत्रस्य मध्ये सुविहितमिह यद् ब्रह्मसूत्रं तदाहु-\nस्तन्मध्येऽन्योन्यमन्तर्गतमथ रचयेद् वृत्तयुग्मं च धीमान्।\nतद्योगात् तिर्यगुद्यज्झषजठरसुषुम्नाध्वना सूत्रमेकं\nयाम्योदग्गामि सूक्ष्मं रचयतु यमसूत्रं तदित्यामनन्ति ॥५॥",
+  "scan_page": [
+   16
+  ],
+  "printed_page": "8",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "the fish-figure (jhaṣa) method: two intersecting circles give the N-S line through their 'belly'"
+  ]
+ },
+ {
+  "n": 42,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "6",
+  "deva": "तत्सूत्रद्वितयेऽथ दिक्षु चतसृष्वङ्कान् समं कल्पयि-\nत्वाङ्कारोपितमध्यकानि सुसमं चत्वारि वृत्तानि च।\nसिध्यन्त्यत्र विदिक्षु वृत्तयुगलीयोगेन मत्स्याः शिवा-\nग्न्यग्रास्तद्गतसूत्रयुग्ममपि चात्राब्ध्यश्रमाकल्पयेत् ॥ ६ ॥",
+  "scan_page": [
+   16
+  ],
+  "printed_page": "8",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 43,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "7",
+  "deva": "सूत्रे प्रागुदगग्रके क्षितितले कृत्वा चतुःखण्डिते\nखण्डे कल्पयतु द्विजादिवसतिं शार्वेऽथ वा नैर्ऋते।\nक्षेत्रे विस्तृतिरस्ति चेत् पुनरपि श्रुत्यंशिते गृह्यते\nशैवे नैर्ऋतखण्डमेव निर्ऋतौ शैवं शुभं चोभयोः ॥ ७ ॥",
+  "scan_page": [
+   16
+  ],
+  "printed_page": "8",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
  }
 ]
