@@ -2682,5 +2682,119 @@
    "The figure ९ of ॥ १९ ॥ carries a stray tick."
   ],
   "notes": []
+ },
+ {
+  "n": 166,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "एवं त्रिधोक्तं गलमञ्चकाख्यं प्रतिर्जगत्या समनिष्क्रमैव ।\nतेषां गलान्तर्गमनं गलोत्सेधाङ्घ्र्यंशतः स्याद् गलमञ्चकानाम्",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "28",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends without ॥ or number after गलमञ्चकानाम् (verse 20)."
+  ]
+ },
+ {
+  "n": 167,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "21",
+  "deva": "कृत्वाधिष्ठानमेवं दृढतरमथ तच्छोषितं पादमानं\nविद्यादङ्घ्र्युच्चमस्मिन्नृतुतुरगभुजङ्गाङ्कपङ्क्तीशभक्ते ।\nएकांशेनान्वितं वा विरहितमथवेतीप्सितात्ताङ्घ्रिदीर्घा-\nदोमासंज्ञाङ्घ्रिपीठोच्चयमपनयता पोतिकाया घनं च॥२१॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "28",
+  "footnotes": [
+   "[1] 'पत्यथा' ख. ग. पाठः."
+  ],
+  "uncertain": [
+   "तच्छोषितं: read so (could be तच्छोधितं).",
+   "Footnote figure 1 not located; the variant 'पत्यथा' presumably refers to मथवेती / ईप्सितात्ता in line 3 (passB/crops/p36_ekamsa.png). Attached here provisionally."
+  ],
+  "notes": []
+ },
+ {
+  "n": 168,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "विन्यस्येत् पादपीठं सुदृढतरशिलासारदारुप्रकॢप्तं\nमासूरोपर्यथाब्ध्यश्रकवसुनृपकोणं क्वचिद् वर्तुलं वा ।\nस्तम्भाधोभागकर्णोन्मितविततदर्धोच्छ्रयं वा तदङ्घ्र्य-\nग्न्यर्धांशोनं च पद्मोपममपि कुहचिद् वाजनाद्यन्वितं च॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "28",
+  "footnotes": [],
+  "uncertain": [
+   "प्रकॢप्तं: printed with a ॢ-like sign under क (or a ligature क्लृ); transcribed ॢ."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 22)."
+  ]
+ },
+ {
+  "n": 169,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "स्तम्भाः स्वविस्तारहुताशभागप्रकॢप्तमूलाग्रशिखासमेताः ।\nस्थाप्या यथार्हं निजपीठिकोर्ध्वे तद्गर्तसंलग्नशिखाः समस्ताः ॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "28",
+  "footnotes": [],
+  "uncertain": [
+   "प्रकॢप्त: as in the previous verse."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 23)."
+  ]
+ },
+ {
+  "n": 170,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "स्तम्भोच्चाब्धीषुषड्भूधरवसुनवदिग्रुद्रभागैकतः स्यात्\nस्तम्भाधोविस्तृतिस्तद्वसुनवदशरुद्रांशहीनोग्रतारः ।\n[2]दण्डोऽप्यश्रायमेतेन च कुहचिदथो मीयते दारुकॢप्तौ\nकुड्यस्तम्भाग्रतारोऽप्यथ तदवयवाकल्पने दण्डसंज्ञः ॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "28",
+  "footnotes": [
+   "[2] 'ण्डाद्यश्रा' क. पाठः."
+  ],
+  "uncertain": [
+   "Figure 2 stands above ण्डो of दण्डोऽप्य.",
+   "दारुकॢप्तौ: as above.",
+   "दण्डसंज्ञः: stained, read so."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 24)."
+  ]
+ },
+ {
+  "n": 171,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "25",
+  "deva": "स्तम्भास्तन्मूलतारश्रुतिमितचतुरश्रोर्ध्वभागाः समस्ता\nमूलेऽध्यर्धाग्निवेदाशुगरसतातिकर्णोन्मिताब्ध्यश्ररूपाः ।\nमध्ये [3]व्यासश्रुतिप्रोन्मितकृतचतुरश्रास्तदूर्ध्वाधरोद्यद्-\nवस्वश्राः सर्वतो वर्तुलनृपवसुकोणाश्च यद्वा विधेयाः ॥ २५ ॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "28",
+  "footnotes": [
+   "[3] 'वास' ख. ग. पाठः."
+  ],
+  "uncertain": [
+   "रसतातिकर्णो: printed तति? read ताति (the second ता looks long); kept as read.",
+   "Figure 3 above व्या of व्यास."
+  ],
+  "notes": [
+   "Footnote 3 runs over onto a second line ('वा / स')."
+  ]
  }
 ]
