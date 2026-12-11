@@ -3881,5 +3881,92 @@
   "notes": [
    "ends ॥ with no printed number (28)"
   ]
+ },
+ {
+  "n": 243,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "29",
+  "deva": "युग्मास्तुलाः स्तम्भलुपादयः स्युः\nसर्वास्त्वयुग्माः खलु पङ्क्तयस्ताः।\nनृगेहनिर्दिष्टकराधिकाश्चेद्\nविनाशदास्ताः खलु पङ्क्तयः स्युः ॥ २९ ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "40",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "beams in even numbers, rows in odd numbers"
+  ]
+ },
+ {
+  "n": 244,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "प्राचीनेऽग्निसमर्चनादिकमुदीचीने कुटुम्बादिकं\nव्यत्यस्य प्रकरोतु वा द्वयमिदं याम्येऽतिथिप्रीणनम्।\nपाश्चात्त्ये धनसन्निधापनमदो द्वन्द्वं विपर्यस्य वा\nशेषार्धे तु तयोस्तथा शयनविद्याभ्यासनाद्यं चरेत् ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "40",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (30): use of each hall by direction"
+  ]
+ },
+ {
+  "n": 245,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "31",
+  "deva": "कृत्वा दिङ्नवनागवर्गपदभिन्ने क्षेत्रकेऽन्तर्गतै-\nरष्टयङ्काब्धिमितैर्विधातृपदयुक्तं प्राङ्गणं मध्यत।\nशालाः पङ्क्तियुगार्यकादिकजुषस्तद्बाह्यतस्तद्बहि-\nर्गोष्ठोलूखलवेश्मकादिविलसत्पङ्क्त्यावृतं कल्पयेत् ॥३१॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "40",
+  "footnotes": [],
+  "uncertain": [
+   "रष्टयङ्काब्धि: read as printed (अष्ट-अङ्क-अब्धि)",
+   "मध्यत (no visarga) as printed"
+  ],
+  "notes": []
+ },
+ {
+  "n": 246,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "32",
+  "deva": "कार्तान्त्यां खलसद्म धान्यभवनं तत्रापि वा नैर्ऋते\nकुर्वीताथ धनालयं धनपतौ प्राच्यां तथापांपतौ।\nसिंहे वालितुलाकुलीरभवने धान्यालयोक्तेषु वा\nधान्यागारविधिर्धनोदितपदे कुत्रापि चावश्यके ॥ ३२ ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "40",
+  "footnotes": [],
+  "uncertain": [
+   "वालितुला: read as printed (अलि-?)"
+  ],
+  "notes": [
+   "storehouses placed by zodiac sign positions on the site"
+  ]
+ },
+ {
+  "n": 247,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "गोशालेन्द्रजलेशयोर्वितथपूषाभ्यन्तराले मता\nपर्जन्यैन्द्रिपदे तथा कुसुमदन्तद्वारपालान्तरे।\nभृङ्गे शोषपदेऽथवात्र महिषागारं यमेऽप्युक्षशा-\nलास्मिन् क्वाप्यथवास्तु मर्मविलसच्छूलं समस्तं त्यजेत् ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "40",
+  "footnotes": [
+   "[1] 'यः' क. पाठः."
+  ],
+  "uncertain": [
+   "footnote figure 1 not located on the page"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (33): cattle sheds"
+  ]
  }
 ]
