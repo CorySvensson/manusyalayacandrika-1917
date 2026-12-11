@@ -1098,5 +1098,97 @@
   "notes": [
    "ends ॥ with no printed number (31)"
   ]
+ },
+ {
+  "n": 68,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "ता देवता वास्तुशरीरसंस्थाः सन्तर्पितास्त्विष्टफलप्रदाः स्युः।\nताश्चेदनिष्टा विपरीतदाः स्युस्तस्माद् विदध्यादिह वास्तुपूजाम्॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "13",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (32)"
+  ]
+ },
+ {
+  "n": 69,
+  "kind": "colophon",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां दिङ्निर्णयादिशुभवीथी-\nपरिग्रहवास्तुदेवतानिर्णयो नाम\nद्वितीयोऽध्यायः।",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "13",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 70,
+  "kind": "heading",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "अथ तृतीयोऽध्यायः।",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "13",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 71,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "1",
+  "deva": "शिम्बिः साष्टतिलैर्यवोदरमिति प्राहुस्तदष्टोन्मितं\nमात्राख्याङ्गुलमङ्गुलैरिनमितैः प्रोक्ता वितस्तिस्ततः।\nतद्द्वन्द्वं करकिष्कुरत्निभुजदोर्मुष्ट्यादिसंज्ञं तत-\nस्त्वेकैकाङ्गुलवृद्धितोऽङ्गुलविशेषादप्यथो भिद्यते ॥ १ ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "13",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "the measures: barley-grain belly, 8 = mātrāṅgula, 12 aṅgula = vitasti, two vitasti = kara/kiṣku/ratni/bhuja/dos/muṣṭi"
+  ]
+ },
+ {
+  "n": 72,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "मात्राख्याङ्गुलिपञ्चविंशतिमितं मानं विमाने स्मृतं\nप्राजापत्यकसंज्ञितं सुरगृहे तेनापि मेयं क्वचित्।\nएतैरेव वराङ्गुलैः परिमितं षड्विंशतिप्रोन्मितै-\nर्मानं क्वापि समस्तधाम्नि विहितं नाम्ना धनुर्मुष्टिकम् ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "13",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (2)"
+  ]
+ },
+ {
+  "n": 73,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "3",
+  "deva": "सम्प्रोक्ताङ्गुलिसप्तविंशतिमितं मानं यदुक्तं बुधै-\nर्नाम्ना तत्तु धनु[1]र्ग्रहं यदमुना ग्रामादिकं मीयते।\nरथ्याध्वोपवनादिसम्मितिविधौ वापीतटाकादिके\nचेष्टं तत्र धनु[2]र्ग्रहं त्वथ धनुर्मुष्टिश्च तत्रेष्यते ॥ ३ ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "13",
+  "footnotes": [
+   "[1, 2] 'नुग्रहं' क. ख. पाठः."
+  ],
+  "uncertain": [],
+  "notes": []
  }
 ]
