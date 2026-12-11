@@ -4146,5 +4146,35 @@
   "notes": [
    "rewarding the builders; the house-entering rites"
   ]
+ },
+ {
+  "n": 259,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "45",
+  "deva": "कर्ता चाथ क्रियान्ते महितगुरुवरं भोजयित्वा यथेष्टं\nगोभूम्याद्यैश्च दत्त्वा विधिवदवहितो दक्षिणां मुख्यरूपाम्।\nआज्ञामादाय तस्मान्निखिलमपि जनं प्रीणयन् भूरिदानैः\nस्वीयैः सार्धं स्वगेहे सुचिरमधिवसेत् पूर्णकामः सुखेन ॥ ४५ ॥",
+  "scan_page": [
+   51
+  ],
+  "printed_page": "43",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 260,
+  "kind": "colophon",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां बाह्यगेहकूपतटाकादिविधानं नाम\nसप्तमोऽध्यायः ॥\nसमाप्ता मनुष्यालयचन्द्रिका ॥",
+  "scan_page": [
+   51
+  ],
+  "printed_page": "43",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "the closing line शुभं भूयात्। below the colophon is printer's matter, not transcribed"
+  ]
  }
 ]
