@@ -1342,5 +1342,147 @@
   "notes": [
    "Ends with ॥ without number (verse 12)."
   ]
+ },
+ {
+  "n": 83,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "13",
+  "deva": "हस्तेनैव गृहाद्यमुक्तमुदितं कुत्रापि मात्राङ्गुलै-\nरत्यावश्यकतो यवैरपि परीणाहं च गत्यादि च ।\nमानुष्येषु तु बाह्यगेहगतिनिष्ठादौ चतुर्हस्तको\nदण्डो यष्टिरिति स्मृतोऽष्टगुणितो दण्डोऽत्र रज्जुर्भवेत् ॥१३॥",
+  "scan_page": [
+   22,
+   23
+  ],
+  "printed_page": "14-15",
+  "footnotes": [],
+  "uncertain": [
+   "गृहाद्यमुक्तमुदितं: faint and stained; read so (passB/crops/p22_fn.png)."
+  ],
+  "notes": [
+   "Page break after line 2."
+  ]
+ },
+ {
+  "n": 84,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "तालाद्यैः प्रतिमादिकं खलु यवैर्मेयं च भूषादिकं\nवस्त्रप्रावरणांशुकादि परिमेयं स्याद् वितस्त्या तथा ।\nशस्त्राद्यं तदनामिकाङ्गुलियुगेनैवं च तद्व्यासतो\nमुष्ट्या याज्ञिकभाजनादि यजमानस्यान्यदङ्घ्र्यादिना(म् ?) ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 14).",
+   "Editor's bracketed query printed at the end of line 4: (म् ?)."
+  ]
+ },
+ {
+  "n": 85,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "15",
+  "deva": "द्विजभवनादिबहुत्वाद् ग्रामाद्याः सम्भवन्ति बहुभेदाः ।\nउत्तममध्याधमतो मानविशेषैश्च सम्भवेदेषाम् ॥ १५ ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 86,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "16",
+  "deva": "योजनमितचतुरश्रं भूभागं ग्राममुत्तमं प्राहुः ।\nमध्यममर्धप्रमितं *प्रायशोऽधमं ग्रामम् ॥ १६ ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [
+   "* इह 'तदर्धकम्' इत्यपेक्षितं भाति ।"
+  ],
+  "uncertain": [],
+  "notes": [
+   "The asterisk stands before प्रायशो; the footnote (editor's suggestion of a lacuna) is printed at the page foot."
+  ]
+ },
+ {
+  "n": 87,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "17",
+  "deva": "नगरस्य सहस्रादि द्विसहस्रान्तं च दण्डमानं स्यात् ।\nपत्तनसंज्ञं तद्वत् पोतान्वितवारि(नि)धितटोपेतम् ॥ १७ ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Editor's bracketed supplement printed: वारि(नि)धि."
+  ]
+ },
+ {
+  "n": 88,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "18",
+  "deva": "पुरमिति नरवरभवनप्रधानमाहुर्वणिग्जनादियुतम् ।\nनगरं राजवरालयसकलजनागारमण्डितं विदितम् ॥ १८ ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 89,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "19",
+  "deva": "एकविप्रवरागारतत्कुटुम्बसमन्वितम् ।\nएकभोगं भवेद् ग्रामं तद्भृत्यायतनावृतम् ॥ १९ ।।",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [],
+  "uncertain": [
+   "The closing mark after १९ looks like a daṇḍa followed by a broken double daṇḍa; transcribed as printed-looking '।।'."
+  ],
+  "notes": []
+ },
+ {
+  "n": 90,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "20",
+  "deva": "ग्रामाद्यखिलं द्विजभवनादिबहुत्वादनेकधा ज्ञेयम् ।\nमानविशेषैरुत्तममध्याधमसंज्ञितं च सम्भवति ॥ २० ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 91,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "21",
+  "deva": "उत्तरयुगबाह्यान्तो मन्दिरविस्तार एव देवगृहे ।\nश्रेष्ठो दण्डस्तद्वज्जगति प्रान्तावसानिको मध्यः ॥ २१ ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "15",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
  }
 ]
