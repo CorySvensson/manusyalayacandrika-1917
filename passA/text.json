@@ -2931,5 +2931,117 @@
   "notes": [
    "ends ॥ with no printed number (38): roof rafters (lupā) in odd numbers"
   ]
+ },
+ {
+  "n": 185,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "एकाङ्घ्र्यूनादिदण्डोच्छ्रयमुपरि निधायोत्तरे वाजनं प्राक्\nतिर्यग्दण्डोच्छ्रयाङ्घ्र्यूनितबहल[2]तुलास्तासु वंशानुवृत्त्या।\nस्वार्धाक्रान्ता जयन्ती तदुपरि सुसमीकृत्य कृत्वानुवंशं\nनिश्छिद्रं छादयेत् स्वोचितघनफलकाप्रस्तरेणोर्ध्वभागम् ॥",
+  "scan_page": [
+   38,
+   39
+  ],
+  "printed_page": "30-31",
+  "footnotes": [
+   "[2] 'त' क. पाठः."
+  ],
+  "uncertain": [
+   "footnote figure 2 above तु of तुलाः",
+   "p. 39 top line faint (स्वार्धाक्रान्ता ... सुसमीकृत्य)"
+  ],
+  "notes": [
+   "runs across the page break; ends ॥ with no printed number (39); the ceiling of planks (phalakā)"
+  ]
+ },
+ {
+  "n": 186,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "40",
+  "deva": "यद्वा कपोतवलभीविलसत्तुलोलु-\nपोद्यत्पिधानफलकादितुलाविशेषैः।\nयुक्तं च खण्डफलकादिविचित्रचित्र-\nमूर्तिप्रभेदसहितं महितं विदध्यात् ॥ ४० ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "31",
+  "footnotes": [],
+  "uncertain": [
+   "second line faint; खण्डफलका read with doubt"
+  ],
+  "notes": []
+ },
+ {
+  "n": 187,
+  "kind": "colophon",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां\nपञ्चमोऽध्यायः।",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "31",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "colophon without a chapter name"
+  ]
+ },
+ {
+  "n": 188,
+  "kind": "heading",
+  "chapter": 6,
+  "printed_number": null,
+  "deva": "अथ षष्ठोऽध्यायः।",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "31",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 189,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "1",
+  "deva": "अल्पे धामनि बाह्यमेव महति त्वारूढमप्युत्तरं\nविष्कम्भे तनुयात् स्वगेहविहितैर्योन्यादिभिः संयुतम्।\nवस्वृष्यर्कयुगाङ्गुलादिगतिरन्तः स्यादलिन्दं तु तत्\nतावत् स्वोच्छ्रयमस्य कर्णसदृशी विष्कम्भपादायतिः ॥ १ ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "31",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 190,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "2",
+  "deva": "विष्कम्भपादं तु तदङ्गभेदैर्युक्तं तथा कल्पलतादिचित्रैः।\nमहातरङ्गान्तरुदीर्णचूचुक(प्र ?)सूनसंशोभितमातनोतु ॥ २ ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "31",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "(प्र ?) is the editor's query, printed in the line"
+  ]
+ },
+ {
+  "n": 191,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "3",
+  "deva": "कुर्यादुत्तरपट्टतोऽखिललुपालम्बं तदौचित्यतः\nस्तम्भोच्चे शरभाजिते द्वितयतो यद्वाङ्कभक्तेऽब्धिभिः।\nअद्र्यंशिन्युरगांशिते च हुतभुग्भागैस्तथाङ्घ्र्युच्छ्रय-\nत्र्यंशार्धांशत एव वाभिलषितं षोढोदितेष्वेषु तु ॥ ३ ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "31",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
  }
 ]
