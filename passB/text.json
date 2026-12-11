@@ -2896,5 +2896,121 @@
   "notes": [
    "Ends with ॥ without number (verse 31)."
   ]
+ },
+ {
+  "n": 178,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "32",
+  "deva": "उत्तरविस्तारघने व्यत्यस्यापि प्रकल्पयेत् क्वापि ।\nतत्र तु चूलीति मता तस्यामेवार्पयेत लुपाः ॥ ३२ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "30",
+  "footnotes": [],
+  "uncertain": [
+   "अर्पयेत: no virāma visible; kept as printed."
+  ],
+  "notes": []
+ },
+ {
+  "n": 179,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "33",
+  "deva": "एक एव यदि वाजनं भवत्युत्तरस्य शरभाजिते घने ।\nउच्चमंशयुगलेन निष्क्रमोऽप्यस्य पट्टमवशिष्टभागतः ॥ ३३ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "30",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 180,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "अल्पवाजनयुतोत्तरे घने नागभागिनि मह[1]त् त्रिभागतः ।\nएकतोऽल्पमुभयोश्च निष्क्रमः स्वोच्चतो भवति पट्टमब्धिभिः ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "30",
+  "footnotes": [
+   "[1] 'हे त्रि' ग. पाठः."
+  ],
+  "uncertain": [
+   "Figure 1 stands above ह of महत्."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 34)."
+  ]
+ },
+ {
+  "n": 181,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "बाणांशिन्यखिलोत्तरस्य तु घने द्वाभ्यां महद् वाजनं\nचैकेनाल्पमथातनोतु महितं पट्टं च शिष्टांशतः ।\nअब्ध्यादीश्वरपश्चिमांशिनि घने सर्वोत्तरस्यैकतो\nयुक्त्या वाजनयोश्च निष्क्रममथान्यत्रापि चैवं विधिः ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "30",
+  "footnotes": [],
+  "uncertain": [
+   "अब्ध्यादीश्वरपश्चिमांशिनि: printed so; kept."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 35)."
+  ]
+ },
+ {
+  "n": 182,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "36",
+  "deva": "स्तम्भमूर्धनि निधाय पोतिकामुत्तरं नदुपरि प्रकल्पयेत् ।\nपोतिकाविवरतः समुद्गतस्तम्भमस्तकशिखाहितावटम् ॥ ३६ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "30",
+  "footnotes": [],
+  "uncertain": [
+   "नदुपरि: the first akṣara is printed as न (for तदुपरि); kept as printed (passB/crops/p38_tadu.png)."
+  ],
+  "notes": []
+ },
+ {
+  "n": 183,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "37",
+  "deva": "अथोत्तरोच्चोच्चतदर्धतारां क्षुद्रोत्तराख्योत्तरपट्टिकां च ।\nसङ्कीलयेदुत्तरबाह्यपश्चादूर्ध्वे दृढैः स्वोचितदारुकीलैः ॥ ३७ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "30",
+  "footnotes": [],
+  "uncertain": [
+   "दारुकीलैः: partly stained, read so."
+  ],
+  "notes": []
+ },
+ {
+  "n": 184,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "कीलास्ते कूटसूत्रेष्वखिलनिलयमध्येऽपि च द्वारमध्ये\nकर्तव्यास्ते समस्ता यवमितगतिभिः सूत्रतोऽतीतमध्याः ।\nयुक्त्या पङ्क्तिं लुपानां सममपि परिकल्प्याथ मध्ये च तासां\nकार्याः कीलास्त्वयुग्माः खलु सकललुपायुग्मसङ्ख्या विधेयाः॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "30",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 38)."
+  ]
  }
 ]
