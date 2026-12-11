@@ -1787,5 +1787,111 @@
    "हते/हृते: in several places the ह with a hook may be ह्र / हृ; read as seen (अष्टहते, विहृते, अर्णवहृते, वसुहृते)."
   ],
   "notes": []
+ },
+ {
+  "n": 111,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "41",
+  "deva": "केवलनाहेऽद्रिहते त्रिघ्ने नाहे च शिष्यते वारः ।\nद्विघ्ने वा त्रिघ्ने वा नाहे नृपभाजिते ध्रुवाद्याः स्युः ॥ ४१ ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "19",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Running head of this page reads चतुर्थोऽध्यायः."
+  ]
+ },
+ {
+  "n": 112,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "42",
+  "deva": "क्षेत्रफले व्यययुक्ते नृपभक्ते वा ध्रुवादयः शिष्टाः ।\nध्रुव[1]धान्यजयविनाशाः खरकान्तमनःप्रसादसुमुखत्वम् ॥ ४२ ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "19",
+  "footnotes": [
+   "[1] 'वभनधा' ख. पाठः."
+  ],
+  "uncertain": [
+   "ध्रुवधान्य: above व stand two marks that look like an e/ai-mātrā; one is taken as the footnote figure 1 (variant 'वभनधा' for वधान्य?). Could also be read ध्रुवैधान्य (passB/crops/p27_dhruva_x.png)."
+  ],
+  "notes": []
+ },
+ {
+  "n": 113,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "43",
+  "deva": "सौमुख्यासौम्यत्वे विरोधवित्तोद्भवक्षयाक्रन्दाः ।\nवृद्धिजयौ च क्रमशः संज्ञातुल्यं फलं भवेदेषाम् ॥ ४३ ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "19",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 114,
+  "kind": "colophon",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां मानभेदयो-\nन्यायव्ययादिनिर्णयो नाम\nतृतीयोऽध्यायः ।",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "19",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Followed by a short rule."
+  ]
+ },
+ {
+  "n": 115,
+  "kind": "heading",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "अथ चतुर्थोऽध्यायः ।",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "19",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 116,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "1",
+  "deva": "स्वाभीष्टालयदीर्घमङ्गणविधिं तेषां पृथङ् नाहतो\nयोन्यायर्क्षवयोव्ययादि शुभदं सर्वप्रकारादपि ।\nसम्पाद्याथ गृहेऽष्टदीर्घगुणविस्तारादिभेदान् पृथग्\nदीर्घव्यासमितिं करोतु च यथात्राल्पान्तरालं सुधीः ॥ १ ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "19",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 117,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "2",
+  "deva": "इष्टाद् दीर्घात् सर्वधाम्नां च नाहो\nविस्तारोऽस्माद् विस्तृतेः पादमानम् ।\nतस्मान्मासूरं च तच्छेषतः स्यात्\nस्तम्भः स्तम्भाद् विस्तृतिश्चोत्तराणाम् ॥ २ ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "19",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
  }
 ]
