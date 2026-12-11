@@ -1,0 +1,147 @@
+[
+ {
+  "n": 1,
+  "kind": "heading",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "॥श्रीः॥\nमनुष्यालयचन्द्रिका।",
+  "scan_page": [
+   9
+  ],
+  "printed_page": "1",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "title in large display type; page carries no printed number (implied p. 1)"
+  ]
+ },
+ {
+  "n": 2,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "1",
+  "deva": "नृसिंहयादवाकारतेजोद्वितयमद्वयम्।\nराजते नितरां राजराजमङ्गलधामनि ॥ १ ॥",
+  "scan_page": [
+   9
+  ],
+  "printed_page": "1",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ह and य of नृसिंहयादव are printed close but are separate akṣaras (compound nṛsiṃha-yādava)"
+  ]
+ },
+ {
+  "n": 3,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "श्रीमत्कुण्डपुरे विराजति पे[1]रक्कोडे च तेजः परं\nनावानाम्नि च धाम्नि यच्च नितरां मल्लीविहारालये।\nअश्वत्थाख्यनिकेतनेऽपि च पुरे श्रीकेरलाधीश्वरे\nसम्भूयैतदुरुप्रकाशविषये चित्ते ममोज्जृम्भताम् ॥",
+  "scan_page": [
+   9
+  ],
+  "printed_page": "1",
+  "footnotes": [
+   "[1] 'व' ख. पाठः."
+  ],
+  "uncertain": [
+   "पे: the sign above प may be the footnote figure 1 alone or with an ai-stroke (पै); crop p009_v02_perakkode.png"
+  ],
+  "notes": [
+   "the verse ends with ॥ and no printed number (the next verse is numbered ३)"
+  ]
+ },
+ {
+  "n": 4,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "3",
+  "deva": "श्रीमङ्गलास्पदसदाश्रयनीलकण्ठ-\nप्रेमप्रकर्षनिलयः सकलाभिवन्द्यः।\nश्रीमद्गिरीन्द्रतनयातनयोऽङ्घ्रिभाजां\nकामप्रदो जयति मत्तमतङ्गजास्यः ॥ ३ ॥",
+  "scan_page": [
+   9
+  ],
+  "printed_page": "1",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 5,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "4",
+  "deva": "तद्देवपादकमलैकसमाश्रयः को-\nऽप्युद्द्योतमानगुरुवर्यकृपाभियोगात्।\nविद्यापरिश्रमपरो बहुधात्मशुद्ध्या-\nमुद्योगवान् भवति बालविबोधने च ॥ ४ ॥",
+  "scan_page": [
+   9,
+   10
+  ],
+  "printed_page": "1-2",
+  "footnotes": [],
+  "uncertain": [
+   "ऽप्युद्द्योत: the conjunct before यो may be द्द्य or द्य (द्यो with a preceding द)"
+  ],
+  "notes": [
+   "runs across the page break (scan pp. 9-10)"
+  ]
+ },
+ {
+  "n": 6,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "5",
+  "deva": "येषां श्रुतिप्रणयिनी धिषणा यदीय-\nसङ्कल्पकल्पिततनुः परमेश्वरोऽपि।\nतेषां महीसुमनसां महनीयभासा-\nमुत्तंसये परमुदारपदारविन्दम् ॥ ५ ॥",
+  "scan_page": [
+   10
+  ],
+  "printed_page": "2",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 7,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "6",
+  "deva": "निसर्गसंसिद्धसमस्तशिल्प-\nप्रावीण्यमाद्यं द्रुहिणं प्रणम्य।\nमया मनुष्यालयचन्द्रिकैषा\nविलिख्यते मन्दधियां हिताय ॥ ६ ॥",
+  "scan_page": [
+   10
+  ],
+  "printed_page": "2",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 8,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "7",
+  "deva": "मयमतयुगलं प्रयोगमञ्ज-\nर्यपि च निबन्धनभास्करीययुग्मम्।\nमनुमतगुरुदेवपद्धतिश्री-\nहरियजनादिमहागमा जयन्ति ॥ ७ ॥",
+  "scan_page": [
+   10
+  ],
+  "printed_page": "2",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 9,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "8",
+  "deva": "मार्कण्डेययुगं पराशरमुरारिप्रोक्तरत्नावली-\nसारान् काश्यपविश्वकर्ममतयुग्माद्यं कुमारागमम्।\nसव्याख्यां हरिसंहितां विवरणाद्यं वास्तुविद्यादिकान्\nदृष्ट्वा तन्त्रसमुच्चयोक्तमनुसृत्यैवात्र संक्षिप्यते ॥ ८ ॥",
+  "scan_page": [
+   10
+  ],
+  "printed_page": "2",
+  "footnotes": [],
+  "uncertain": [
+   "closing ॥ after ८ falls at the strip edge; assumed as printed elsewhere"
+  ],
+  "notes": [
+   "a dark stain over विवरणाद्यं; letters legible"
+  ]
+ }
+]
