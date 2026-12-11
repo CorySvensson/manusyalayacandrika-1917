@@ -705,5 +705,114 @@
   "notes": [
    "No daṇḍa after line 1 (ends ऐशखण्डम्). Number closed by a single daṇḍa as printed (॥ ८ ।)."
   ]
+ },
+ {
+  "n": 45,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "आग्नेयखण्डं यमसंज्ञितं स्यान्मृतिप्रदं चाखिलवर्ज्यमेतत् ।\nवायव्यमप्यासुरसंज्ञितत्वान्निन्द्यं विशां क्वापि च गृह्यते तत्",
+  "scan_page": [
+   16
+  ],
+  "printed_page": "8",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Last two lines of scan p. 16; no closing ॥ or number is printed after तत् (verse 9). The next page opens with a new verse numbered 10."
+  ]
+ },
+ {
+  "n": 46,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "10",
+  "deva": "भूपादिवर्णनियमेन यमोदगाया-\nमोपेतमध्यचतुरश्रमहीतले तु ।\nकर्णाध्वना निर्ऋतिमारुतकोणमूल-\nशैवानलाग्रभवसूत्रयुगं हि रज्जुः ॥ १० ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "9",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 47,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "सूत्रस्य रज्ज्वोरपि चाग्रमूलैर्विद्धे गृहादिस्थितमध्यसूत्रे ।\nहीनायतिप्राङ्गणतश्चतुःशालागारतोऽन्यत्र भवन्ति दोषाः ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "9",
+  "footnotes": [],
+  "uncertain": [
+   "चतुःशाला: the u-sign under च is faint (passB/crops/p17_sutrasya.png).",
+   "मध्यसूत्रे and दोषाः faintly printed but legible."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 11)."
+  ]
+ },
+ {
+  "n": 48,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "12",
+  "deva": "प्रागादि क्रमशः स्याद् वेधफलं पतिवियोगकुष्ठरुजौ ।\nरिपुपीडात्मजधनहान्यनिलरुजः स्वकुलधान्यहान्याद्याः ॥१२॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "9",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 49,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "13",
+  "deva": "क्षेत्रस्यैशादिखण्डे नवकृतिपदसम्भिन्नवास्त्वङ्गकोष्ठे-\nष्वेकस्यार्कांशतः स्याद् विततिरिह महासूत्ररज्ज्वोः प्रसिद्धा ।\nतत्ताद्दिग्वर्गकोष्ठैर्विहितशतपदेष्वेककोष्ठे भभागो\nविस्तारं सूत्ररज्ज्वोरहिकृतिपदभिन्नेष्वथैकाष्टिभागः ॥ १३ ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "9",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "First daṇḍa of ॥ १३ ॥ is damaged in print."
+  ]
+ },
+ {
+  "n": 50,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "समस्तगेहाङ्गणकूपवापीद्वारादिमध्यस्थितसूत्रवेधः ।\nमिथः समस्तेष्वपि वर्जनीयो रज्ज्वोश्च कोणालयकर्णयोश्च ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "9",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 14)."
+  ]
+ },
+ {
+  "n": 51,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "15",
+  "deva": "वीथीविस्तृतिकल्पनासु बहुधा दण्डो भवेन्मेदिनी-\nविस्ताराद् गृहकर्तृपूरुषसमोत्सेधोऽत्र तालो मतः ।\nतालैस्तैर्दशनन्दवारणमितैर्दण्डस्त्रिधा तेषु त-\nद्वीथीविस्तृतिमेकतो वितनुयाद् यद्यस्ति भूविस्तृतिः ॥१५॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "9",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
  }
 ]
