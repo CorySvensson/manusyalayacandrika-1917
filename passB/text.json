@@ -995,5 +995,115 @@
   "notes": [
    "Ends with ॥ without number (verse 25)."
   ]
+ },
+ {
+  "n": 62,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "26",
+  "deva": "ब्रह्मा मध्यपदेऽथ शर्वसहितः स्कन्दोऽर्यमा जृम्भकः\nप्रागादौ [1]पिलिपिञ्छकश्च चरकीशादौ विदार्याह्वयां ।\nभूयः पूतनिका च पापपदपूर्वा राक्षसी बाह्यत-\nश्चैतेऽष्टावपदस्थिताश्च परितो देवग्रहास्तद्बहिः ॥ २६ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "12",
+  "footnotes": [
+   "[1] 'विठिवञ्छकं च च' ग. पाठः.",
+   "[2] 'यः' ख. ग. पाठः."
+  ],
+  "uncertain": [
+   "Footnote figure 1 stands above पि of पिलिपिञ्छकश्च (passB/crops/p20_top.png).",
+   "प्रागादौ: the प्र is damaged in print.",
+   "Footnote 2 ('यः'): its figure could not be found on the page (crops p20_mid1, p20_mid2, p20_murdha, p20_bottom); the footnote line is given here and in the record of the verse beginning मूर्ध्नीशो (see there)."
+  ],
+  "notes": [
+   "A comma-like speck stands before परितो in line 4."
+  ]
+ },
+ {
+  "n": 63,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "आसीद् दैत्यः प्रहतो निजभुजबलवीर्यादिनाक्रान्तकाष्ठा-\nनिष्ठो द्वेष्टा सुराणां स तु युधि पतितो विद्धगात्रो धरित्र्याम् ।\nव्याप्तः सर्वत्र पश्चाद् बहुतरपरिवृत्त्यैव पृथ्वीं विमथ्नन्\nमर्त्या दुःस्था मुनीन्द्रास्त्वपि च मखभुजस्तावदेवं बभूवुः ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "12",
+  "footnotes": [],
+  "uncertain": [
+   "प्रहतो: middle glyph read ह followed by तो; could be a compressed ह्त / हस्त (passB/crops/p20_prahasta_x2.png).",
+   "व्याप्तः: second akṣara read प्त (passB/crops/p20_vyapta_x2.png)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 27)."
+  ]
+ },
+ {
+  "n": 64,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "सर्वव्याप्तेऽप्यमुष्मिन्नतनु तनुघटाभ्यन्तरे व्योम यद्वत्\nतद्वन्नित्यं विशेषान्नगरपुरमहीक्षेत्रखण्डाङ्गणादौ ।\nउत्ताने नैर्ऋताशाविनिहितचरणे यावदीशात्तशीर्षे\nजाते तावन्निषेदुः स्थिरमिह विबुधास्तस्य देहे क्षणेन ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "12",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 28)."
+  ]
+ },
+ {
+  "n": 65,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "29",
+  "deva": "मूर्ध्नीशोऽस्य तु संस्थितो नयनयोः पर्जन्यकश्चादिति-\nश्चापस्तद्वदने तथा गलतले तस्यापवत्साह्वयः ।\nवामश्रोत्रगतो जयन्त इतरत्रास्यादितिः संस्थिता\nवामांसे स्थितवानमर्त्यपतिरप्यंसेऽर्गलो दक्षिणे ॥ २९ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "12",
+  "footnotes": [
+   "[1] 'विठिवञ्छकं च च' ग. पाठः.",
+   "[2] 'यः' ख. ग. पाठः."
+  ],
+  "uncertain": [
+   "मूर्ध्नीशो: the conjunct after मू read र्ध्नी (could be read र्धी) (passB/crops/p20_murdha.png).",
+   "A small mark at the foot of तो in संस्थितो may be the footnote figure 2 (variant 'यः', i.e. संस्थितः?); not certain."
+  ],
+  "notes": []
+ },
+ {
+  "n": 66,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "अर्कादयो वामभुजस्थिताः स्युश्चन्द्रादयो दक्षिणहस्तगाश्च ।\nवामप्रकोष्ठे सविता च सावित्रोऽन्यत्र रुद्रः शिवजित् प्रकोष्ठे ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "12",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 30)."
+  ]
+ },
+ {
+  "n": 67,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "महीधरार्यौ कुचयोर्विवस्वान् मित्रश्च कुक्षौ द्रुहिणोऽथ नाभौ ।\nइन्द्रोऽस्य मेढ्रेऽण्डयुगे तु तज्जित् पादद्वये तस्य परे प्रविष्टाः ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "12",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 31)."
+  ]
  }
 ]
