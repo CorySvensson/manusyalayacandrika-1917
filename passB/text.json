@@ -3734,5 +3734,107 @@
    "सश्रीमुखेन्दु: ligature read ख + ेन्दु (मुखे-न्दु)."
   ],
   "notes": []
+ },
+ {
+  "n": 230,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "द्वारव्यासाब्धिबाणोर्म्यवनिधरभुजङ्गांशितैकांशतीव्र-\nव्यासा व्यासार्धपादोनितबहलमिता द्वारतुल्यायतिश्च ।\nकर्तव्या सूत्रपट्टी ज्वलनशरमहीध्रा[1]दिकौजस्तनाढ्या\nमुक्तादामादिपद्मस्थितमहितरमाकृष्णविघ्नेशयुक्ता ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "38",
+  "footnotes": [
+   "[1] 'जि' ग. पाठः."
+  ],
+  "uncertain": [
+   "Figure 1 stands above दि of महीध्रादि."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 16)."
+  ]
+ },
+ {
+  "n": 231,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "17",
+  "deva": "माता वामगता कवाटफलका सा सूत्रपट्ट्याश्रया\nपुत्री दक्षिणगामिनीति सकलद्वारेषु सम्प्रेक्ष्यताम् ।\nद्वारोच्चानलवेदबाणरसभागोच्चां तदुच्चाब्धिबा-\nणोर्म्यद्र्यंशघनप्रतानसहितामाकल्पयेतारमाम् ॥ १७ ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "38",
+  "footnotes": [],
+  "uncertain": [
+   "आकल्पयेत अरमाम्: printed आकल्पयेतारमाम् (no virāma), kept."
+  ],
+  "notes": []
+ },
+ {
+  "n": 232,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "द्वारव्यासपयोधिबाणरससप्तांशकात्तायतं\nकुर्यादर्गलमायतोर्मिगिरिमातङ्गांशतारान्वितम् ।\nविस्तारार्धघनं घनोन्मितलसत्खण्डद्वयं चारमा-\nमूलाग्रान्तिकसम्प्रकॢप्तकबलीसम्प्राप्तखण्डान्तरम् ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "38",
+  "footnotes": [],
+  "uncertain": [
+   "सम्प्रकॢप्त: ligature as elsewhere (ॢ sign)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 18)."
+  ]
+ },
+ {
+  "n": 233,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "अधोर्गलं मातृकवाटसंस्थं पुत्रीगतं चार्गलमूर्ध्वसङ्गि ।\nअथारमामध्यमतीत्य मध्यात् सुकीलयेताथ कवाटपृष्ठे ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "38",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 19)."
+  ]
+ },
+ {
+  "n": 234,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "एकजातितरुभिः प्रकल्पितं द्वारपादफलकादिकं शुभम् ।\nअन्यथा यदि वधूकुशीलता सम्भवेदिति वदन्ति केचन ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "38",
+  "footnotes": [],
+  "uncertain": [
+   "वदन्ति: stained."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 20)."
+  ]
+ },
+ {
+  "n": 235,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "21",
+  "deva": "एकं कवाटं यदि वामभागे मध्यादधो वोपरि वारमा स्यात् ।\nतदर्गलं वर्तुलमष्टकोणं वेदाश्रकं वा दृढशृङ्खला वा ॥ २१ ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "38",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
  }
 ]
