@@ -4117,5 +4117,104 @@
   "notes": [
    "Printer's signature 'G' and a library accession stamp at the foot (not transcribed)."
   ]
+ },
+ {
+  "n": 253,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "39",
+  "deva": "राज्ञां धामनि भूसुरस्थितिगृहं नित्यार्चनायाङ्गणे\nशर्वेन्द्राग्निजलेशदिक्षु कुलदैवार्चाप्रतिष्ठादि च ।\nप्रासादादिविधानमीशसुरनाथाग्न्यन्तकाशागतं\nकेतूत्थं वृषजं करोतु च निरृत्यादौ क्रमाच्छ्रेयसे ॥ ३९ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [
+   "निरृत्यादौ: र + ृ ligature as elsewhere.",
+   "Number ३९ partly broken."
+  ],
+  "notes": []
+ },
+ {
+  "n": 254,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "40",
+  "deva": "सेवितकुलदैवतधामेशनिरृत्यादिके तु वृषजं स्यात् ।\nगृहपुरपत्तननगरग्रामादावभिमुखा भवन्ति तदा ॥ ४० ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 255,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "निरङ्गसाङ्गादिविभिन्नगेहप्रतिष्ठिता याः प्रतिमास्तु तासाम् ।\nचलाचलत्वोभयभेदतस्तत्क्रियावशाच्चापि भवेद् विशेषः ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 41)."
+  ]
+ },
+ {
+  "n": 256,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "42",
+  "deva": "सौख्यार्थं धरणीभृतां मणिगृहं मित्रे विहारोऽनिले\nव्यायामोऽर्गलके तथैव निरृतौ स्नानादि पर्जन्यके ।\nइन्द्रे तोयपतौ च भुक्तिनिलयं नृत्तादि गान्धर्वके\nशस्त्राद्यं निरृतौ गृहक्षतपदे प्राच्ये च शय्यागृहम् ॥ ४२ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 257,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "दण्डान्तं समतीत्य वप्रमुदितं मृद्भिः शिलाद्यैस्तथा\nश्रेष्ठं तत् परिखा तु मध्यममते शाखावृतिश्चाधम[1]म् ।\nतत्पानादिषु कण्टकिद्रुमलता ग्राह्याश्च वेण्वादयः\nकुर्याद् द्रव्यवशादिहैकमुदितान् वृक्षांश्च दिक्षु क्रमात् ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [
+   "[1] 'मा ।' क. पाठः."
+  ],
+  "uncertain": [
+   "Figure 1 printed above the last म of अधमम्, together with a hook that looks like an ai-mātrā (passB/crops/p50_adhama.png); read अधमम्.",
+   "मध्यममते: read so (मध्यमम् अते?); kept as printed."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 43)."
+  ]
+ },
+ {
+  "n": 258,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "44",
+  "deva": "एवं निर्माप्य गेहं प्रथममिह वृतस्तन्त्रिवर्यस्तदन्ते\nतत्कर्तॄन् शिल्पिनस्तान् वलयमणिलसत्कुण्डलाद्यैर्यथेष्टम् ।\nसन्तोष्यापाद्य चैतत् स्वयमपि यजमानेन सम्यङ्मुहूर्ते\nगत्वा तद्वास्तुपूजाद्यखिलशुभविधिं साधु कुर्वीत तस्मिन् ॥४४॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "42",
+  "footnotes": [],
+  "uncertain": [
+   "तत्कर्तॄन्: printed with a double-ṛ sign (र्तॄ); read so.",
+   "यथेष्टम् and सम्यङ्: a stain covers part of line 2-3; read so."
+  ],
+  "notes": []
  }
 ]
