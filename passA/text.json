@@ -903,5 +903,95 @@
    "footnote figure 1 appears above वास्तो (वास्तोश्च); variant forms read from the footnote as printed"
   ],
   "notes": []
+ },
+ {
+  "n": 57,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "21",
+  "deva": "नाड्यः प्रागुदगग्रगा दश दशैकाशीतिकोष्ठे शिवा-\nग्न्यग्राः पञ्च पृथङ् नवोर्मिगुणकोष्ठस्थास्तथा रज्जवः।\nमर्माण्यष्टरसाशुगाब्धिगुणसङ्ख्यानैरकोष्ठस्थितै\nसूत्रैर्योगसमुद्भवानि तु शतं वर्ज्यानि कुड्यादिषु ॥ २१ ॥",
+  "scan_page": [
+   18,
+   19
+  ],
+  "printed_page": "10-11",
+  "footnotes": [],
+  "uncertain": [
+   "कोष्ठस्थितै (no visarga) as printed"
+  ],
+  "notes": [
+   "runs across the page break"
+  ]
+ },
+ {
+  "n": 58,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "प्राग्वोदक्पदभास्करांशदलमात्रं मर्मसूत्रस्थितै-\nर्नीत्वा विन्यसनान्न मर्मपरिपीडा स्तम्भकुड्यादिषु।\nवास्तुन्यत्र निपीडिते महिषसिंहानेकपानां शिरो\nहैमं कूर्मवराहयोश्च निखनेत् तच्छान्तये शान्तिकृत् ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (22)"
+  ]
+ },
+ {
+  "n": 59,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "23",
+  "deva": "एकाशीतिपदे प्रकल्प्य नवकं मध्येऽस्य बाह्यावृतौ\nषट्कं दिक्षु विदिक्षु युग्मयुगलं चैकैकशस्तद्बहिः।\nचत्वारिंशदथैषु पञ्च च विरिञ्चाद्याः पदेषु स्थिता\nबाह्येऽष्टावपदस्थितास्त्र्यधिकपञ्चाशत् स्युरेवं सुराः ॥२३॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 60,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "ईशाद्यं बहिरावृतिस्थपदकेष्वीशानपर्जन्यका-\nवैन्द्रीन्द्रौ रविसत्यकौ भृशखगौव्यादांस्तथा पूषणः।\nभूयो वै वितथं गृहक्षतयमौ गन्धर्वभृङ्गौ मृगं\nपित्राख्यान् प्रतिहारपालमपि सुग्रीवं क्रमात् कल्पयेत् ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [],
+  "uncertain": [
+   "जयन्त expected after पर्जन्यका-: the print reads वैन्द्रीन्द्रौ; भृशखगौव्यादांस्तथा (for भृशखगौ व्योमाद...?) read as printed, crop owed"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (24); the Vāstupuruṣa deities of the outer ring"
+  ]
+ },
+ {
+  "n": 61,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "भूयः पुष्पादिदन्तं वरुणमसुरशोषाख्यरोगेरनागौ[1]न्\n[2]मुख्यं भल्लाटमिन्द्वर्गलमदितिदिती चेति बाह्यावृ[3]तौ स्युः।\nईशाद्यावापवत्सार्यकसवितृकसावित्रसंज्ञौ विवस्वा-\nनिन्द्राख्यश्चेन्द्रजिन्मित्रकशिवशिवजिद्भूभृतोऽन्तर्वृतौ स्युः ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [
+   "[1] 'गौ',",
+   "[2] 'खमु' (?),",
+   "[3] 'वृति स्युः' ग. पाठः."
+  ],
+  "uncertain": [
+   "positions of footnote figures 1-3: 1 above नागौन्, 3 above बाह्यावृतौ; figure 2 not clearly seen (placed at मुख्यं by sense)",
+   "रोगेरनागौन् as printed"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (25)"
+  ]
  }
 ]
