@@ -234,5 +234,83 @@
   "footnotes": [],
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 16,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "15",
+  "deva": "लक्षणहीने धामनि वसतामशुभानि सम्भवन्त्येव ।\nजन्माद्यवसानान्तं मनसा निश्चित्य कारयेत् तस्मात् ॥ १५ ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "4",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 17,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "16",
+  "deva": "तत्र क्रमेण बहुधा धरणीपरीक्षा\nदिङ्निर्णयादिशुभवीथिपरिग्रहश्च ।\nधाम्नां प्रमाणविधिरङ्कणकुट्टिमादी-\nन्यङ्गानि बाह्यविधयश्च तथा विधेयाः ॥ १६ ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "4",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 18,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": "17",
+  "deva": "गोमर्त्यैः फलपुष्पदुग्धतरुभिश्चाढ्या समा प्राक्प्लवा\nस्निग्धा धीररवा प्रदक्षिणजलोपेताशुबीजोद्गमा ।\nसम्प्रोक्ता बहुपांसुरक्षयजला तुल्या च शीतोष्णयोः\nश्रेष्ठा भूरधमा समुक्तविपरीता मिश्रिता मध्यमा ॥ १७ ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "4",
+  "footnotes": [],
+  "uncertain": [
+   "प्राक्प्लवा: compact ligature after प्रा, read क्प्ल (passB/crops/p12_prakplava.png)."
+  ],
+  "notes": []
+ },
+ {
+  "n": 19,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "वृत्तार्धेन्दुनिभा त्रिपञ्चरसकोणा शूलशूर्पाकृति-\nर्मत्स्यानेकपकूर्मपृष्ठकपिलावक्त्रोपमा मेदिनी ।\nभस्माङ्गारतुषास्थिकेशचितिवल्मीकादिभिः संयुता\nवर्ज्या मध्यनता सगर्भकुहरा विस्रा विदिक्स्थापि च ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "4",
+  "footnotes": [],
+  "uncertain": [
+   "वक्त्रोपमा: ligature क्त्र compact (passB/crops/p12_vaktra.png)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 18)."
+  ]
+ },
+ {
+  "n": 20,
+  "kind": "verse",
+  "chapter": 1,
+  "printed_number": null,
+  "deva": "इन्द्राशादिनतावनी तदितराशाद्युन्नताष्टौ क्रमाद्\nगोवह्न्यन्तकभूतवारिफणभृन्मातङ्गधान्याह्वयाः ।\nवीथ्योऽत्र क्रमशोऽभिवृद्धिधनहान्यन्तार्थहानिप्रदा\nदारिद्र्यात्मजहानिवित्तशुभदास्तादृक्क्षितौ तस्थुषाम् ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "4",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 19)."
+  ]
  }
 ]
