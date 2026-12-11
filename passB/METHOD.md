@@ -17,3 +17,5 @@
 - Self-check, record 107: "वितानविहतायामं" -> "विताननिहतायामं" (self-check crop p26_vihata: नि, not वि).
 - Self-check, record 128: "शुद्राद्यागम" -> "शूद्राद्यागम" (self-check: long ū visible, scan p. 29).
 - Self-check, record 141: "कश्चिच्चतुःशाल" -> "क्वचिच्चतुःशाल" (self-check crop p31_kvacit: क्व ligature, not कश्).
+- Self-check, record 150: footnote read 'न्तर्वितौ' (was 'न्तर्विते').
+- Self-check, record 158: "द्व्यङ्गुलोच्चोनितम्" -> "द्वित्र्यङ्गुलोच्चोनितम्" (self-check crop p34_dvitrya: द्वि + त्र्य).
