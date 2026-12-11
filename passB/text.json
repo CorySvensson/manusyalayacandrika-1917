@@ -1893,5 +1893,112 @@
   "footnotes": [],
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 118,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "3",
+  "deva": "तत्तदुत्तरविस्ताराल्लुपानीप्रादिविस्तृतिः ।\nउत्तरार्द्धेन तत्तद्विस्तारादेव कल्प्यते ॥ ३ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [
+   "The two lines are very faintly printed. Line 1: second akṣara (त्त) and the त्त of उत्तर nearly invisible; ल्लु read from a hooked ligature (passB/crops/p28_v3c.png).",
+   "Line 2: उत्तरार्द्धेन read from faint traces (त्त invisible; र्द्धे with reph) (passB/crops/p28_w.png); तत्तद्विस्ताराद् could also be read तत्ताद्विस्ताराद् (passB/crops/p28_v3d.png). As read, line 2 has 15 syllables, one short of the metre: an akṣara may be lost in the faint print."
+  ],
+  "notes": []
+ },
+ {
+  "n": 119,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "4",
+  "deva": "षड्हस्तादिनिजेष्टदीर्घकरसङ्ख्यानेऽष्टनिघ्ने स्वदिग्-\nयोन्याढ्ये सति तत्त्रिभाग इह तद्गेहस्य नाहो भवेत् ।\nव्यत्यासक्रियया भवेदपि च तद्दीर्घोऽथ नाहेऽर्धिते\nदीर्घोने परिशिष्यतेऽत्र विततिः सर्वत्र मर्त्यालये ॥ ४ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [
+   "षड्हस्तादि: first ligature read ड्ढ/ड्ह; taken as षड्ह."
+  ],
+  "notes": []
+ },
+ {
+  "n": 120,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "5",
+  "deva": "स्वाभीष्टदीर्घहस्ते द्विघ्ने सति तत्त्रिभागसंयुक्ते ।\nस्वाभीष्टयोनिसङ्ख्यात्र्यंशयुते नाह इति च सम्भवति ॥ ५ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 121,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "6",
+  "deva": "नाहाङ्घ्र्यंशेन दीर्घो विततिरपि भवेत् तुल्यवेदाश्रगेहे\nनाहार्धे नन्दभक्ते विततिरुदधिभागैश्च दीर्घो विशिष्टैः ।\nस स्यात् पादाधिकोऽर्धाधिक इह परिणाहेऽर्धिते दिग्विभक्ते\nषड्भिर्दीर्घश्चतुर्भिर्विततिरिति सुरागारयोग्यास्त्रयोऽमी ॥ ६ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [
+   "सुरागारयोग्यास्त्रयोऽमी: the ligature before यो is blurred; read स्त्र (passB/crops/p28_suraga.png)."
+  ],
+  "notes": []
+ },
+ {
+  "n": 122,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "7",
+  "deva": "पादाधिको मनुजसद्मनि गृह्यते त-\nत्रावश्यके समततायतिकोऽपि कैश्चित् ।\nअर्धाधिकोऽत्र न हितो मुनिभिः समस्त-\nपादोनतापि कथिताखिलनाशिनीति ॥ ७ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 123,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "8",
+  "deva": "नाहार्धे द्वादशाद्यैस्त्रिभिरपि च विभक्तेऽथवा षोडशाद्यै-\nर्विंशत्याद्यैश्च तत्त्वादिभिरपि मनुयुग्मादिभिर्दन्तसङ्ख्यैः ।\nतत्तत्तुर्यप्रहीणैरथ विततिरुदध्यंशतः शेषभागै-\nर्दीर्घो वस्वङ्कपङ्क्त्यादिभिरपि गुणविस्तारमाहुर्मुनीन्द्राः ॥ ८ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 124,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "9",
+  "deva": "नाहार्धे शिवभक्ते विततिस्त्रिभिरष्टभिश्च दीर्घो वा ।\nदीर्घार्धादधिकतरं व्यासं नेच्छन्ति गर्गदक्षाद्याः ॥ ९ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [
+   "गर्गदक्षाद्याः: line is stained; read so (passB/crops/p28_garga.png)."
+  ],
+  "notes": []
  }
 ]
