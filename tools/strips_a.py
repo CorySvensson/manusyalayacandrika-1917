@@ -5,7 +5,7 @@ import sys
 from PIL import Image
 p = int(sys.argv[1]); n = int(sys.argv[2]) if len(sys.argv) > 2 else 4
 im = Image.open(f'passA/pages/p-{p:02d}.png'); w, h = im.size
-x0, x1 = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (int(w * .12), int(w * .90))
+x0, x1 = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (int(w * .03), int(w * .93))
 step = h / n
 for k in range(n):
     a = max(0, int(k * step - 120)); b = min(h, int((k + 1) * step + 120))
