@@ -15,3 +15,5 @@
 - Self-check, record 71: "करकिष्कुवरत्नि" -> "करकिष्क्वरत्नि" (ligature is ष्क्व, no u-sign, scan p. 21).
 - Self-check, record 92: "पादुकयुगलाव्ध्यधिको" -> "पादुकयुगलावधिको" (self-check: no ya after dh, scan p. 24).
 - Self-check, record 107: "वितानविहतायामं" -> "विताननिहतायामं" (self-check crop p26_vihata: नि, not वि).
+- Self-check, record 128: "शुद्राद्यागम" -> "शूद्राद्यागम" (self-check: long ū visible, scan p. 29).
+- Self-check, record 141: "कश्चिच्चतुःशाल" -> "क्वचिच्चतुःशाल" (self-check crop p31_kvacit: क्व ligature, not कश्).

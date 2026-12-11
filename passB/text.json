@@ -1910,7 +1910,8 @@
   "footnotes": [],
   "uncertain": [
    "The two lines are very faintly printed. Line 1: second akṣara (त्त) and the त्त of उत्तर nearly invisible; ल्लु read from a hooked ligature (passB/crops/p28_v3c.png).",
-   "Line 2: उत्तरार्द्धेन read from faint traces (त्त invisible; र्द्धे with reph) (passB/crops/p28_w.png); तत्तद्विस्ताराद् could also be read तत्ताद्विस्ताराद् (passB/crops/p28_v3d.png). As read, line 2 has 15 syllables, one short of the metre: an akṣara may be lost in the faint print."
+   "Line 2: उत्तरार्द्धेन read from faint traces (त्त invisible; र्द्धे with reph) (passB/crops/p28_w.png); तत्तद्विस्ताराद् could also be read तत्ताद्विस्ताराद् (passB/crops/p28_v3d.png). As read, line 2 has 15 syllables, one short of the metre: an akṣara may be lost in the faint print.",
+   "Self-check (passB/crops/p28_uttara_e.png): a dot above the end of उत्तरार्द्धेन may be an anusvāra (…र्द्धेनं); the akṣara before न might also be read ढे/द्वे. Left unresolved."
   ],
   "notes": []
  },
@@ -2059,15 +2060,13 @@
   "kind": "verse",
   "chapter": 4,
   "printed_number": "13",
-  "deva": "मित्रे दक्षिणपश्चिमे पुनरुदक्प्राच्ये च गेहे मिथ-\nस्तस्मात् तद्युगलोत्थकोणनिलयः शेषो विधेयोऽपि च ।\nअन्यत् कोणयुगं तथैकमथवा न श्लेषयेत् सूतिका-\nशुद्राद्यागमनिष्क्रमार्थमुदितो मार्गोऽयमेवात्र तु ॥ १३ ॥",
+  "deva": "मित्रे दक्षिणपश्चिमे पुनरुदक्प्राच्ये च गेहे मिथ-\nस्तस्मात् तद्युगलोत्थकोणनिलयः शेषो विधेयोऽपि च ।\nअन्यत् कोणयुगं तथैकमथवा न श्लेषयेत् सूतिका-\nशूद्राद्यागमनिष्क्रमार्थमुदितो मार्गोऽयमेवात्र तु ॥ १३ ॥",
   "scan_page": [
    29
   ],
   "printed_page": "21",
   "footnotes": [],
-  "uncertain": [
-   "शुद्राद्य: printed with short u (शु), kept as printed."
-  ],
+  "uncertain": [],
   "notes": []
  },
  {
@@ -2274,7 +2273,7 @@
   "kind": "verse",
   "chapter": 4,
   "printed_number": null,
-  "deva": "कश्चिच्चतुःशालगृहे समस्ते सर्वोत्तराणामपि मध्यसूत्रे ।\nनाहो विधेयो यदि तत्तु मध्यप्ररूढमानं भवनं वदन्ति ॥",
+  "deva": "क्वचिच्चतुःशालगृहे समस्ते सर्वोत्तराणामपि मध्यसूत्रे ।\nनाहो विधेयो यदि तत्तु मध्यप्ररूढमानं भवनं वदन्ति ॥",
   "scan_page": [
    31
   ],
