@@ -2566,5 +2566,121 @@
    "द्व्यङ्गुलोच्चोनितम्: read द्व्य (could be द्वि+य)."
   ],
   "notes": []
+ },
+ {
+  "n": 159,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "13",
+  "deva": "नृणां धामनि पादमानमुदितं स्वस्वोत्तरोपानहो-\nर्मध्यं साङ्घ्रिकरत्रिकोन्मितमिदं त्वल्पालये दृश्यते ।\nगेहव्याससमं तदर्धसहितं व्यासाब्धिषट्सप्तव-\nस्वङ्कांशांशयुतं च तैर्विरहितं चैवं मुनीन्द्रा जगुः ॥ १३ ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "27",
+  "footnotes": [],
+  "uncertain": [
+   "दृश्यते: printed with ढ-like form (दृ); read दृश्यते."
+  ],
+  "notes": []
+ },
+ {
+  "n": 160,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "भक्तेऽस्मिन् पादमाने गुणचतुरिषुषट्सप्तनागाङ्कदिग्भि-\nस्तेष्वेकांशो भवेत् कुट्टिममपि च तथेध्मांशिने वा रसांशः ।\nनन्दद्वन्द्वैः शरांशो दिनकरयुगभक्तेऽद्रिभागो मुनीन्द्रै-\nर्द्व्यंशं तिथ्यंशिते स्याज्जलधिपरिमितो विश्वभक्तेऽपि चैवम् ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "27",
+  "footnotes": [],
+  "uncertain": [
+   "तथेध्मांशिने: the letters ध्मां-शि-ने are widely spaced in print (passB/crops/p35_tathe.png); read as printed.",
+   "विश्वभक्तेऽपि: the प of पि is set raised above the line and the ि-mātrā is displaced (type slipped) (passB/crops/p35_visva.png)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 14)."
+  ]
+ },
+ {
+  "n": 161,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "15",
+  "deva": "मासूरमानानि चतुर्दशैवं भवन्ति तेभ्यः पृथगूनिताश्चेत् ।\nरसाद्रिनागाङ्कदशेशभागाश्चतुर्युताशीतिमितानि सन्ति ॥ १५ ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "27",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 162,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "इष्टाधिष्ठानमाने नवभिरथ विभक्ते त्रिभिः पादुकोच्चं\nषड्भिः कुर्याज्जगत्युच्छ्रयमथ नयनाद्यंशकैर्वा क्रमेण ।\nद्वेधैवं मञ्चकं स्यात् प्रतिगलरहितं सर्वतः पादुकस्य\nस्वोच्चाङ्घ्र्यूनार्धवह्न्यंशत इह शरभक्ते त्रिभिर्निष्क्रमो वा ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "27",
+  "footnotes": [],
+  "uncertain": [
+   "वह्न्यंशत: ligature read ह्न्य."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 16)."
+  ]
+ },
+ {
+  "n": 163,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "17",
+  "deva": "रसांशिते वाञ्छितकुट्टिमोच्चे प्रकल्पयेत् पादुकमेकतोऽथ ।\nत्रिभिर्जगत्युच्छ्रयमेकतस्तद्गलं प्रतिं तद्वदिहैकतोऽपि ॥१७॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "27",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 164,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": null,
+  "deva": "सायकांशिनि तु कुट्टिमोच्छ्रये पादुकोच्छ्रयमिहैकभागतः ।\nद्व्यंशतोऽथ जगतीं गलं प्रतिं चैकतो विरचयेदथेति वा ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "27",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 18)."
+  ]
+ },
+ {
+  "n": 165,
+  "kind": "verse",
+  "chapter": 5,
+  "printed_number": "19",
+  "deva": "देवेन्द्रांशिनि कुट्टिमे द्वितयतः सम्पादयेत् पादुकं\nषड्भागैर्जगतीगलाङ्गमिलया कुर्यादधो वाजनम् ।\nअश्विभ्यां गलमूर्ध्ववाजनमवन्यंशेन नेत्रांशतः\nप्रत्युच्चं गलमञ्चकाभिधमिदं सद्वाजनं भूतिकृत् ॥ १९ ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "27",
+  "footnotes": [
+   "[1] 'मश्वका' ख. पाठः."
+  ],
+  "uncertain": [
+   "The figure 1 of the footnote could not be located in the text; the footnote ('मश्वका') evidently refers to गलमञ्चका in line 4 and is attached here (passB/crops/p35_manca.png).",
+   "The figure ९ of ॥ १९ ॥ carries a stray tick."
+  ],
+  "notes": []
  }
 ]
