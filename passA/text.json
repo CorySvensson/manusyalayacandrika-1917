@@ -813,5 +813,95 @@
   "notes": [
    "the daṇḍa (rod) of 10, 9 or 8 tālas; tāla = the height of the householder"
   ]
+ },
+ {
+  "n": 52,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "16",
+  "deva": "नन्दद्वन्द्वपुटेन वा वृतितया बाह्यादिमध्यान्तिमा\nवीथ्यः स्युः परितः पिशाचदिविषद्वित्ताधिभूदण्डिनाम्।\nनागाम्ब्वग्निविनायकद्रुहिणनाम्नां चासु निन्द्याः स्मृताः\nपैशाचाग्न्यहिदण्डिनां गृहविधौ वीथ्यश्चतुर्दिक्ष्वपि ॥ १६ ॥",
+  "scan_page": [
+   17,
+   18
+  ],
+  "printed_page": "9-10",
+  "footnotes": [
+   "[1] 'लतं बा' ग. पाठः. (footnote on scan p. 17; figure 1 placed over वृतितया? not yet located)"
+  ],
+  "uncertain": [
+   "footnote figure on p. 17 not located in the text"
+  ],
+  "notes": [
+   "runs across the page break"
+  ]
+ },
+ {
+  "n": 53,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "यावत् कल्पितमङ्गणं गृहविधौ स्वार्धान्विता तावती\nवीथीविस्तृतिरुत्तमाङ्गणसमा मध्या तदल्पाधमा।\nक्षेत्रेऽल्पे पुनरङ्कणार्धविततां वीथीं प्रकुर्यात् तदा\nप्राच्योदीच्यगृहं भवेत् सलिलवीथ्यारूढमेवं च वा ॥",
+  "scan_page": [
+   18
+  ],
+  "printed_page": "10",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (17)",
+   "अङ्गण and अङ्कण both printed"
+  ]
+ },
+ {
+  "n": 54,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "क्षेत्रेऽत्यल्पे तु मध्येऽङ्गणमपि च कृतान्तात्मभूसूत्रयोगात्\nकिञ्चिन्नीत्वा स्वगत्यापि च भवनचतुष्कं कृतं दृश्यते च।\nअत्यल्पा एव वीथ्यो ह्यशुभशुभफलान्येवमेवाल्परूपा-\nण्यस्मादीशादिखण्डाद्यधिगतनववीथीविधिर्नेष्यतेऽत्र ॥",
+  "scan_page": [
+   18
+  ],
+  "printed_page": "10",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (18)"
+  ]
+ },
+ {
+  "n": 55,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "19",
+  "deva": "[य]ावत् प्राङ्गणदैर्घ्यमानममुनैकाध्यर्धवीथीततं\nतेनाष्टादशभूमिमानमिति वा क्षेत्राप्तिरन्तः क्रमात्।\n[म]र्यादानियमप्रहीणमनुजागारेऽपि तत्प्राङ्गणा-\nदेवं क्षेत्रमितिं करोतु च पुनर्वप्रान्तमौचित्यतः ॥ १९ ॥",
+  "scan_page": [
+   18
+  ],
+  "printed_page": "10",
+  "footnotes": [],
+  "uncertain": [
+   "first akṣara of lines 1 and 3 lost in the gutter of this scan: [य] and [म] supplied by sense; check the second scan (281060)"
+  ],
+  "notes": [
+   "crop p018_v19_left.png"
+  ]
+ },
+ {
+  "n": 56,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "20",
+  "deva": "एकीकृत्य गणेशपङ्कजभुवोर्वीथीमथैशेऽथवा\nखण्डे नैर्ऋतकेऽत्र वास्तुपदमेकाशीतिखण्डात्मकम्।\nयद्वा नागकृतिप्रभिन्नमथवा दिग्वर्गखण्डोदितं\nकुर्यादेकमिहाङ्गमर्मरचनां वास्तो[1]श्च तद्देवता ॥ २० ॥",
+  "scan_page": [
+   18
+  ],
+  "printed_page": "10",
+  "footnotes": [
+   "[1] 'स्त्वोल्पत' क. पाठः. 'स्त्वोच्चत' ख. पाठः."
+  ],
+  "uncertain": [
+   "footnote figure 1 appears above वास्तो (वास्तोश्च); variant forms read from the footnote as printed"
+  ],
+  "notes": []
  }
 ]
