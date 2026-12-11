@@ -2125,5 +2125,109 @@
   "notes": [
    "ends ॥ with no printed number (20)"
   ]
+ },
+ {
+  "n": 136,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "21",
+  "deva": "कोणेषु सर्वनिलयोत्तरयोगभेदा-\nन्मिश्रत्वमत्र तु विदिग्गृहहीनभावात्।\nदिङ्मन्दिराणि निजयोनिगतिप्रभेदै-\nर्युक्तान्यमूनि यदतोऽपि च भिन्नतात्र ॥ २१ ॥",
+  "scan_page": [
+   30,
+   31
+  ],
+  "printed_page": "22-23",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "runs across the page break"
+  ]
+ },
+ {
+  "n": 137,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "पर्यन्तध्वजमादधीत बहिरप्यन्तश्च तत्पत्रमा-\nनान्तश्चाङ्गणनाहमप्यथ बहिर्नाहं च दिग्धामसु।\nकोणागारगतोत्तरान्तरुदितं नाहं च केतूद्भवं\nयुक्त्या तूत्तरविस्तृतिं च जनयेत् संमिश्रभिन्नालये ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "23",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (22)"
+  ]
+ },
+ {
+  "n": 138,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "मानाद् बाह्यान्निजेष्टाद् रहयतु मितिमाभ्यन्तरीं शेषमानात्\nकोणाब्ध्यश्रोदरोद्यद्भुजमपि शितधीरष्टनिघ्नं विजह्यात्।\nतच्छेषादुत्तराणामपि जनयतु विष्कम्भमष्टयंशतोऽमू-\nन्यापर्यन्तायतान्याकलयतु च चतुर्दिक्षु बाह्यान्तराणि ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "23",
+  "footnotes": [],
+  "uncertain": [
+   "कोणाब्ध्यश्रोदरोद्यद्भुजमपि: the conjunct read द्भु with doubt",
+   "विष्कम्भमष्टयंशतोऽमू-: अष्टयंश as printed"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (23)"
+  ]
+ },
+ {
+  "n": 139,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "प्राग्वत् प्राङ्गणपत्रमानबहिरन्तर्नाहकोणालयाः\nकेतूत्था हि दिगालयास्तु निजयोन्याढ्याः सग[1]त्यन्विताः।\nराजार्हं तदपीह मिश्रकचतुःशालं नृगेहं विदु-\nर्दिक्शाला निजयोनिजा यदखिलार्हं तद् द्विजेष्टं न वा ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "23",
+  "footnotes": [
+   "[1] 'त्या' क. पाठः."
+  ],
+  "uncertain": [
+   "footnote figure 1 placed by sense at सगत्यन्विताः; check"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (24)"
+  ]
+ },
+ {
+  "n": 140,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "तुल्यातानवितानताङ्गणविधौ गत्या विनान्तर्बहि-\nर्योगे तूत्तरपत्रमानपरिणाहोऽप्यस्तु केतूद्भवः।\nकेतूत्था अपि दिग्विदिङ्निलयनान्तर्बाह्यनाहाः स्वम-\nध्योद्यद्द्वारपदा भवन्ति च चतुःशालं गृहं भूभुजाम् ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "23",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (25)"
+  ]
+ },
+ {
+  "n": 141,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": null,
+  "deva": "क्वचिच्चतुःशालगृहे समस्ते सर्वोत्तराणामपि मध्यसूत्रे।\nनाहो विधेयो यदि तत्तु मध्यप्ररूढमानं भवनं वदन्ति ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "23",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (26); a library stamp (CENTRAL ARCHAEOLOGICAL ...) overlaps the lower right margin, not the text"
+  ]
  }
 ]
