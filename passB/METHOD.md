@@ -24,3 +24,7 @@
 - Self-check, record 197: "कोटिलुपाग्रकल्पितशिखा" -> "कोटिलुपाग्रकल्पिताशिखा" (self-check crop p40_kalpita: long ā).
 - Self-check, record 197: "लुपाग्रकल्पितशिखा तस्मा" -> "लुपाग्रकल्पिताशिखा तस्मा" (self-check p40: long ā in line 3 as well).
 - Self-check, record 218: "शरगिरि" -> "शरागिरि" (self-check crop p44_sara2: शरा clearly printed).
+- Self-check, record 223: "भुजङ्गमपतङ्गाढ्यौ" -> "भुवङ्गमपतङ्गाढ्यौ" (self-check p45: व printed, not ज).
+- Self-check, record 224: "स्त्वेष्टायामो" -> "स्वेष्टायामो" (self-check p45: स्वे).
+- Self-check, record 232: "सम्प्रकॢप्त" -> "सम्प्रक्लृप्त" (self-check crop p46_klpta: क + लृ + प्त printed separately).
+- Self-check, record 232: "रससप्तांशकात्तायतं" -> "रससप्तादंशकात्तायतं" (self-check crop p46_sapta: ता + द with a hook below, then ंश).
