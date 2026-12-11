@@ -904,5 +904,96 @@
   "notes": [
    "Stain over the end of line 2 and the middle of line 4."
   ]
+ },
+ {
+  "n": 57,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "21",
+  "deva": "नाड्यः प्रागुदगग्रगा दश दशैकाशीतिकोष्ठे शिवा-\nग्न्यग्राः पञ्च पृथङ् नवोर्मिगुणकोष्ठस्थास्तथा रज्जवः ।\nमर्माण्यष्टरसाशुगाब्धिगुणसङ्ख्यानैरकोष्ठस्थितै\nसूत्रैर्योगसमुद्भवानि तु शतं वर्ज्यानि कुड्यादिषु ॥ २१ ॥",
+  "scan_page": [
+   18,
+   19
+  ],
+  "printed_page": "10-11",
+  "footnotes": [],
+  "uncertain": [
+   "कोष्ठस्थितै: no visarga is printed at the line end (passB/crops/p19_sthitai.png)."
+  ],
+  "notes": [
+   "Page break after line 2."
+  ]
+ },
+ {
+  "n": 58,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "प्राग्वोदक्पदभास्करांशदलमात्रं मर्मसूत्रस्थितै-\nर्नीत्वा विन्यसनान्न मर्मपरिपीडा स्तम्भकुड्यादिषु ।\nवास्तुन्यत्र निपीडिते महिषसिंहानेकपानां शिरो\nहैमं कूर्मवराहयोश्च निखनेत् तच्छान्तये शान्तिकृत् ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Ends with ॥ without number (verse 22)."
+  ]
+ },
+ {
+  "n": 59,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": "23",
+  "deva": "एकाशीतिपदे प्रकल्प्य नवकं मध्येऽस्य बाह्यावृतौ\nषट्कं दिक्षु विदिक्षु युग्मयुगलं चैकैकशस्तद्बहिः ।\nचत्वारिंशदथैषु पञ्च च विरिञ्चाद्याः पदेषु स्थिता\nबाह्येऽष्टावपदस्थितास्त्र्यधिकपञ्चाशत् स्युरेवं सुराः ॥२३॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 60,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "ईशाद्यं बहिरावृतिस्थपदकेष्वीशानपर्जन्यका-\nवैन्द्रीन्द्रौ रविसत्यकौ भृशख[1]गोव्यादांस्तथा पूषणः ।\nभूयो वै वितथं गृहक्षतयमौ गन्धर्वभृङ्गौ मृगं\nपित्राख्यान् प्रतिहारपालमपि सुग्रीवं क्रमात् कल्पयेत् ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [
+   "[1] 'गौ', [2] 'खमु' (!), [3] 'वृति स्युः' ग. पाठः."
+  ],
+  "uncertain": [
+   "भृशखगोव्यादांस्: figure 1 stands above गो (vertical stroke with e-curl, read ो); the following ligature read व्या and then दां (a small tail under द could be read द्य) (passB/crops/p19_khaga_x2.png)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 24). The three footnotes of this page are printed on one line; the line is given whole here and in the next record."
+  ]
+ },
+ {
+  "n": 61,
+  "kind": "verse",
+  "chapter": 2,
+  "printed_number": null,
+  "deva": "भूयः पुष्पादिदन्तं वरुणमसुरशोषाख्यरोगेरना[2]गान्\nमुख्यं भल्लाटमिन्द्वर्गलमदितिदिती चेति बाह्या[3]वृतौ स्युः ।\nईशाद्यावापवत्सार्यकसवितृकसावित्रसंज्ञौ विवस्वा-\nनिन्द्राख्यश्चेन्द्रजिन्मित्रकशिवशिवजिद्भूभृतोऽन्तर्वृतौ स्युः ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "11",
+  "footnotes": [
+   "[1] 'गौ', [2] 'खमु' (!), [3] 'वृति स्युः' ग. पाठः."
+  ],
+  "uncertain": [
+   "रोगेरनागान्: figure 2 above गा (passB/crops/p19_roga_x2.png).",
+   "मिन्द्वर्गलम्: conjunct read न्द्व (passB/crops/p19_indra.png).",
+   "Figure 3 stands above वृ of बाह्यावृतौ (passB/crops/p19_bhuyah.png)."
+  ],
+  "notes": [
+   "Ends with ॥ without number (verse 25)."
+  ]
  }
 ]
