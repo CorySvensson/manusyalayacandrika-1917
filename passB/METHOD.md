@@ -6,3 +6,5 @@
 - passA/ was not opened, listed or read.
 
 ## Decision log
+- Typography: the space before a daṇḍa is normalised to one space (' ।', ' ॥'); where the print sets ॥N॥ without spaces it is kept so. Line breaks as printed; a hyphen at a line end is kept as '-'.
+- Scan p. 18: two lines begin in the gutter and lose their first akṣara (conjecture recorded in 'uncertain'). The second DLI scan was not consulted (not needed for page images elsewhere; letters supplied only as flagged conjecture).
