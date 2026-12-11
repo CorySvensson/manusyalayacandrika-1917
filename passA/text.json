@@ -3557,5 +3557,116 @@
   "footnotes": [],
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 223,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "9",
+  "deva": "द्वाराण्यङ्गणगेहमध्यसिरयोर्मध्यस्थमध्यान्यथो\nकुर्यादङ्गुलकल्पितागमवयोयोनीनि पूर्वादितः।\nयोगावुत्तरतारतुल्यविततौ विस्तारतुल्याङ्घ्रिव-\nह्न्यर्धांशोनघनौ भुजङ्गमपतङ्गाढ्यौ लसद्वाजनौ ॥ ९ ॥",
+  "scan_page": [
+   44,
+   45
+  ],
+  "printed_page": "36-37",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "runs across the page break; doors and their jamb-posts (yoga)"
+  ]
+ },
+ {
+  "n": 224,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "योगादङ्घ्र्यग्निभागाधिकघनयुतनिर्वाजनाधः पटी स्या-\nदूर्ध्वस्थाने तु तुल्योत्तरमिलितनिजाग्रौ च योगौ विधेयौ।\nयोगान्तर्भागनाहो निजदिगुचितयोन्यायवृद्ध्यादियुक्त-\nस्त्वेष्टायामोननाहार्धत इह विततिः स्याद् गुणव्यासतो वा ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "37",
+  "footnotes": [],
+  "uncertain": [
+   "स्त्वेष्टायामोन (= स्वेष्ट-?) as printed"
+  ],
+  "notes": [
+   "ends ॥ with no printed number (10)"
+  ]
+ },
+ {
+  "n": 225,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "11",
+  "deva": "द्वारोर्ध्वपट्यूर्ध्वमथो गणेशपद्मालयायादवमूर्तिभेदान्।\nयथेष्टमापाद्य विचित्रपत्रिप्रभेदयुक्तां फलकां विदध्यात् ॥ ११ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "37",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "the lintel board above the door with images of Gaṇeśa, Lakṣmī (Padmālayā) and Kṛṣṇa (Yādava)"
+  ]
+ },
+ {
+  "n": 226,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "कुड्ये भूयिष्ठविस्तारिणि दिवसकरैर्भाजितेऽन्तर्बहिश्चा-\nप्यद्रीष्वंशान् विधायान्तरविहितसिरालग्नमध्यौ च योगौ।\nकृत्वा क्वाप्येतयोर्मूर्धनि सुदृढतरामूर्ध्वपट्टीं तदूर्ध्वं\nभित्त्यङ्गादीनि कुर्याद् दृढतरशिलया मृत्सुधायोगभेदैः॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "37",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (12)"
+  ]
+ },
+ {
+  "n": 227,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "13",
+  "deva": "अन्तर्नाहजमन्दिरे घनतरे कार्ये च कुड्ये क्वचिद्\nगेहप्राङ्गणपादुकावधि करोतु स्वांशकुड्यं घनम्।\nतत्तत्प्राङ्गणगेहसूत्रमनुसृत्यैवेष्टकुड्यप्रथा-\nनिष्ठं पृष्ठत एव नेयमुदितद्वारोत्तरादीनि च ॥ १३ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "37",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 228,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "कवाटयुग्मं निजतीव्रयुक्तद्वारप्रथार्धप्रततं विधेयम्।\nमात्राङ्गुलैर्नेत्रहुताशसङ्ख्यैः सार्धैश्च यद्वाब्धिमितैर्घनं च ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "37",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (14): the pair of door leaves"
+  ]
+ },
+ {
+  "n": 229,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "15",
+  "deva": "ऊर्ध्वाधरभ्रमणकार्गलसन्धिपाल-\nप्रक्षेपणीयवलयान्यपि पत्रकाणि।\nतिर्यञ्च्युदञ्चि पुलकार्तवकुड्मलानि\nसश्रीमुखेन्दुशकलानि कवाटयोः स्युः ॥ १५ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "37",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
  }
 ]
