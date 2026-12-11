@@ -1867,6 +1867,24 @@
   "notes": []
  },
  {
+  "n": 118,
+  "kind": "verse",
+  "chapter": 4,
+  "printed_number": "3",
+  "deva": "त[त्त]दुत्तरविस्ताराल्लुपानीप्रादिविस्तृतिः।\n[उत्त]रादेर्घनं तत्तद्विस्तारादेव कल्प्यते ॥ ३ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "20",
+  "footnotes": [],
+  "uncertain": [
+   "the print is faint at the top of this page: [त्त] and [उत्त] are restored by sense from traces (crops p028_v03.png, p028_v03_enh.png); आदेर्घनं read with doubt"
+  ],
+  "notes": [
+   "the second DLI scan (in.ernet.dli.2015.281060) is a different work (a Nyāya text), so no second image of this page is available"
+  ]
+ },
+ {
   "n": 119,
   "kind": "verse",
   "chapter": 4,

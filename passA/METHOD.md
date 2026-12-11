@@ -12,3 +12,6 @@
 (filled in as read)
 
 ## Decision log
+- 2026-12-11: the protocol allowed the second DLI scan (in.ernet.dli.2015.281060) for damaged pages. Its page images show a different work (a Navya-Nyāya text, running heads 'vyāptivādaḥ'); it is mislabelled and is not used. Faint places are read from the original jp2 page images of 281062 with contrast enhancement (crops kept) and marked uncertain.
+- Verses with no printed number are recorded with printed_number null; the edition numbers only some verses, but its numbering is continuous, so the missing numbers can be inferred and are noted in each record.
+- Editor's footnotes (variant readings from MSS क, ख, ग) are kept in the record's footnotes field; editor's notes marked * and bracketed queries printed in the verse line are kept as printed and flagged in notes.
