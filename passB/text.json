@@ -3411,5 +3411,101 @@
   "notes": [
    "Ends with ॥ without number (verse 21)."
   ]
+ },
+ {
+  "n": 210,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": null,
+  "deva": "व्यासेऽङ्कांशिन्यधोऽब्धिप्रमितमुपरि बाणोन्मितं कल्पयित्वा\nमध्ये सूत्रध्वजाख्यं विरचयतु लुपापार्श्वयुग्मे समन्तात् ।\nअद्र्यंशिन्यप्यधस्तादनलमितमुदध्युन्मितं चोर्ध्वभागं\nयद्वा बाणांशितेऽग्निप्रमितमुपरि दस्रोन्मितं चाप्यधस्तात्॥",
+  "scan_page": [
+   42,
+   43
+  ],
+  "printed_page": "34-35",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Page break after line 2. Ends with ॥ without number (verse 22)."
+  ]
+ },
+ {
+  "n": 211,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "23",
+  "deva": "ध्वजसूत्रस्योभयतो द्व्यङ्गुलमानेन कल्पयेत् सूत्रम् ।\nतदधस्तादप्यूर्ध्वं तत्तद्विस्तारमाननियमः स्यात् ॥ २३ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "35",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Running head of this page reads सप्तमोऽध्यायः."
+  ]
+ },
+ {
+  "n": 212,
+  "kind": "verse",
+  "chapter": 6,
+  "printed_number": "24",
+  "deva": "कृत्वा वेदाङ्गुलाब्ध्यश्रकमखिललुपापार्श्वयोर्मध्यसूत्रे\nतद्वेदाश्रोत्थकर्णद्वितयमिह वितानं च लम्बं च विद्यात्\nसर्वत्रैतद् विधेयं द्वयमपि वलयस्थानकूटावसान-\nस्थानेष्वप्युत्तराद्यर्पणनियमपदे नीप्रलम्बान्ततोऽपि ॥ २४",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "35",
+  "footnotes": [],
+  "uncertain": [
+   "विद्यात: no virāma visible at the end of line 2; no daṇḍa printed there.",
+   "The closing ॥ after the number २४ is not printed."
+  ],
+  "notes": []
+ },
+ {
+  "n": 213,
+  "kind": "colophon",
+  "chapter": 6,
+  "printed_number": null,
+  "deva": "इति मनुष्यालयचन्द्रिकायां\nषष्ठोऽध्यायः ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "35",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "Followed by a short rule."
+  ]
+ },
+ {
+  "n": 214,
+  "kind": "heading",
+  "chapter": 7,
+  "printed_number": null,
+  "deva": "अथ सप्तमोऽध्यायः ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "35",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 215,
+  "kind": "verse",
+  "chapter": 7,
+  "printed_number": "1",
+  "deva": "चूली वा क्वचिदल्पमन्दिरविधौ तत्रापि युग्माः स्मृता\nविष्कम्भाश्च तदर्धसम्मिततदङ्घ्र्यग्रेषु वंशोऽपि च ।\nतस्मादङ्घ्रिसमुच्छ्रयात् त्यजतु वा क्वाप्यद्रिनागाङ्कदिग्-\nरुद्रांशं त्विह चूलिकोपरि लुपाश्च स्वाग्रधान्याचिताः ॥ १ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "35",
+  "footnotes": [],
+  "uncertain": [
+   "तदङ्घ्र्यग्रेषु and अङ्घ्रिसमुच्छ्रयात्: each has a caret-like mark below the line (printer's correction mark?), not transcribed."
+  ],
+  "notes": []
  }
 ]
