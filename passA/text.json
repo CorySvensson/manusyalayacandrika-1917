@@ -1190,5 +1190,142 @@
   ],
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 74,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "4",
+  "deva": "अष्टाविंशतिसंमिताङ्गुलिमितं प्राच्याख्यमानं भवेद्\nवैदेहं नवविंशतिप्रतिमितैर्मात्राङ्गुलैः सम्मितम्।\nस्यात् त्रिंशत्प्रवराङ्गुलीपरिमितं वैपुल्यमेकाङ्गुली-\nयुक्तं तत्तु भवेत् प्रकीर्णमिति दोर्मानप्रभेदोऽष्टधा ॥ ४ ॥",
+  "scan_page": [
+   21,
+   22
+  ],
+  "printed_page": "13-14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "runs across the page break"
+  ]
+ },
+ {
+  "n": 75,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "5",
+  "deva": "भूसुरकार्ये निलये धनु[1]र्ग्रहं च प्रकीर्णं च।\nवैपुल्यधनुर्मुष्टी भूपानां मानसाधने योज्ये ॥ ५ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [
+   "[1] 'नुग्रहं' क. ख. पाठः."
+  ],
+  "uncertain": [
+   "footnote figure 1: placed by sense at धनुर्ग्रहं (the only such word on the page)"
+  ],
+  "notes": []
+ },
+ {
+  "n": 76,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "6",
+  "deva": "प्राजापत्यं च वैदेहं वैश्यानां सम्मतं भवेत्।\nकिष्कुः प्राच्यं च शूद्राणां किष्कुः सर्वत्र संमतः ॥ ६ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 77,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "7",
+  "deva": "स्वस्वोक्तमानादुपरि प्रदिष्टं सर्वं न चेष्टं क्षितिपादिकानाम्।\nअधस्स्थमानं सकलं क्रमेण वैश्यक्षितीशद्विजवर्णयोग्यम् ॥७॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 78,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "8",
+  "deva": "सुरालये समस्तान्यप्यभीष्टानि यथेप्सितम्।\nमानानि श्रेष्ठमध्याधमाङ्गुलोत्थानि च क्वचित् ॥ ८ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 79,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "9",
+  "deva": "यवोदरैरष्टभिरुन्मितं यन्मात्राङ्गुलं तत् कथितं वरिष्ठम्।\nक्रमेण सप्तांशयवोदरैर्यत् तन्मध्यमं चाधमसंज्ञितं च ॥ ९ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 80,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": "10",
+  "deva": "षाष्टिकशाल्युदरैरप्यष्टाद्यङ्कैर्वराङ्गुलाद्यं वा।\nतच्छाल्यायतजलधिः सार्धत्रितयं त्रिसंमितैर्वापि ॥ १० ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 81,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "नवधेत्युदिताङ्गुलिप्रभेदा नवधा तत्र कराः स्युरुत्तमाद्याः।\nअथ तेऽङ्गुलिवृद्धितोऽष्टधोक्तैः करभेदैः सहिता द्विसप्ततिः स्युः॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (11)"
+  ]
+ },
+ {
+  "n": 82,
+  "kind": "verse",
+  "chapter": 3,
+  "printed_number": null,
+  "deva": "आदौ चतुर्विंशतिसंमितैर्यो मात्राङ्गुलैरुक्तकरः स एव।\nसर्वत्र पूज्यो मतभेदतोऽन्ये सर्वेऽपि च क्वापि यथार्हमिष्टाः ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "14",
+  "footnotes": [],
+  "uncertain": [],
+  "notes": [
+   "ends ॥ with no printed number (12)"
+  ]
  }
 ]
