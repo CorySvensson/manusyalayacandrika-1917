@@ -15,7 +15,7 @@ A letter-by-letter transcription of the Manuṣyālayacandrikā ("moonlight on h
 
 All seven chapters are transcribed: 246 verses, the title, the chapter headings and the colophons. The editor's footnotes (readings of his manuscripts क, ख, ग) are kept in `established/text.json`. The English and Sanskrit title pages, the preface and the publisher's list are not transcribed.
 
-It records what is printed. Misprints stay as printed and are listed in `compare/decisions.tsv` (for example सवसारा- for सर्वसारा-, नदुपरि for तदुपरि). The edition prints verse numbers only for some verses; the numbering is continuous, so every verse's number is known from its position (recorded in each unit). It is not a translation and not a critical edition.
+It records what is printed. Misprints stay as printed and are listed in `compare/decisions.tsv` (for example सवसारा- for सर्वसारा-, नदुपरि for तदुपरि). The edition prints verse numbers only for some verses; the numbering is continuous, so a verse's number can be counted from its position (the printed number is in `printed_number`; most unnumbered verses give the counted number in `notes`). It is not a translation and not a critical edition.
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit).
 
@@ -32,13 +32,15 @@ The git history of this repository is part of the evidence: every transcription 
 3. To rebuild from the two passes: `python3 compare/diff_passes.py`, `python3 compare/tools/establish.py`, `python3 compare/tools/export_text.py`.
 
 ## How the text was settled
-The two passes were compared by script word by word: about 4,150 words each, 77 differences, all settled from close-ups of the page (`compare/decisions.tsv`, crops in `compare/crops/`): 27 for pass A, 48 for pass B, one form read by neither pass and one split between them. Where the passes placed or read an editor's footnote differently, the page decides (`compare/footnotes.tsv`, 25 units).
+The two passes were compared by script word by word: about 3,340 words each, 77 differences, all settled from close-ups of the page (`compare/decisions.tsv`, crops in `compare/crops/`): 27 for pass A, 48 for pass B, one form read by neither pass and one split between them. Where the passes placed or read an editor's footnote differently, the page decides (`compare/footnotes.tsv`, 25 units).
 
 ## Limits
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural. An outside human proofreader is the condition for version 1.0.
-- Many units carry a recorded doubt (`uncertain` in `established/text.json`), mostly faint or broken type. Five akṣaras lost in the binding margin (scan p. 18) or too faint to read (scan p. 28) are supplied by sense in square brackets.
+- Many units carry a recorded doubt (`uncertain` in `established/text.json`), mostly faint or broken type. Four akṣaras lost in the binding margin (scan p. 18: [या]वत्, [म]र्यादा-) or too faint to read (scan p. 28: [उत्त]रादेः) are supplied by sense in square brackets.
 - The other Internet Archive scan catalogued under this title (`in.ernet.dli.2015.281060`) holds a different work, so no second copy of the print could be compared.
-- The position of a few footnote figures could not be found in the verse line; those footnotes are attached by sense and say so.
+- A few footnote figures could not be seen on the page (units 75, 139, 150, 168, 192); there the figure is placed by sense and the unit's `uncertain` list says so. In unit 67 the footnote is attached by sense with no figure in the verse.
+- Pass A planned a separate self-check of its own reading; it was not run, and the comparison with pass B took its place. Pass A committed every 6 to 8 verses, not every 5 as `PROTOCOL.md` asks; pass B kept the rule.
+- The scan PDF itself (`source/scan.pdf`) is not in the repository; rebuild it from the Internet Archive page images (below).
 - No outside e-text was used.
 
 ## Report a correction

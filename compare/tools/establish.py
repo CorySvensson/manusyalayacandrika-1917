@@ -29,6 +29,22 @@ for d in rows:
     if '\n' in seg and ' ' in new: rep = rep.replace(' ', '\n', 1)
     r['deva'] = text[:m[0].start()] + rep + text[m[0].end():]
     log.append((d['id'], old, '->', new))
+# footnote figures placed from the page images (review 2026-12-11): (unit, old, new); each must match once
+FIGFIX = [
+    (112, 'ध्रुवध[1]ान्य', 'ध्रुव[1]धान्य'),          # figure stands over व (whole-akṣara boundary)
+    (185, 'बह[2]लतुला', 'बहल[2]तुला'),              # figure stands over तु
+    (109, 'स्व[1]त्र्यंशेन', 'स्वत्र्यंशेन'),          # footnote belongs to 108 (compare/footnotes.tsv)
+    (108, 'परिकल्प्यमा', 'परिक[1]ल्प्यमा'),          # variant 'ल्य' for ल्प्य
+    (258, 'र्य[1]थेष्टम्', 'र्यथेष्टम्'),            # footnote belongs to 257
+    (257, 'चाधमम्।', 'चाधमम्[1]।'),               # variant 'मा ।' for the closing म।
+    (243, 'लुपादयः', 'लुपादय[1]ः'),               # figure stands over य
+    (31, 'तथा चेद्', 'तथा [1]चेद्'),               # figure stands above-left of चेद्
+    (52, 'वृतितया', 'वृति[1]तया'),                 # figure stands over the second ति
+]
+for u, a, b in FIGFIX:
+    r = byn[u]
+    if r['deva'].count(a) != 1: raise SystemExit(f'FIGFIX {u}: {r["deva"].count(a)} matches of {a!r}')
+    r['deva'] = r['deva'].replace(a, b)
 for r in A:
     r['deva'] = re.sub(r' +\n', '\n', r['deva']).strip()
     # editorial restorations are bracketed as whole akṣaras ([या]वत्, not [य]ावत्)
@@ -38,6 +54,19 @@ B = {r['n']: r for r in json.load(open('passB/text.json', encoding='utf-8'))}
 for r in A:
     r['uncertain'] = list(r['uncertain']) + ['pass B: ' + x for x in B.get(r['n'], {}).get('uncertain', [])]
     r['decisions'] = [f"{d['id']} ({dec[d['id']]['decision']}): {dec[d['id']]['page_shows']}" for d in rows if int(d['unitA']) == r['n']]
+# doubts settled by the comparison (review 2026-12-11): (unit, start of the doubt, replacement or None to drop)
+SETTLED = [
+    (31, 'footnote figure 1 on this page not yet located', 'footnote figure 1 located above-left of चेद् (pass B; review 2026-12-11)'),
+    (52, 'footnote figure on p. 17 not located', 'footnote figure 1 located over the second ति of वृतितया (pass B; review 2026-12-11)'),
+    (109, 'footnote figure 1 placed by sense', None),
+    (258, 'footnote figure 1 placed by sense', 'the footnote of p. 42 belongs to unit 257 (pass B located the figure); a stain over the end of line 2'),
+    (247, 'footnote figure 1 not located', None),
+    (118, 'the print is faint at the top of this page: [त्त] and [उत्त]', 'the print is faint at the top of this page: तत्तद् is read from traces (decision d028) and [उत्त] is restored by sense (crops p028_v03.png, p028_v03_enh.png); आदेर्घनं read with doubt'),
+]
+for u, start, rep in SETTLED:
+    r = byn[u]; hit = [x for x in r['uncertain'] if x.startswith(start)]
+    if len(hit) != 1: raise SystemExit(f'SETTLED {u}: {len(hit)} doubts start {start!r}')
+    r['uncertain'] = [(rep if x == hit[0] else x) for x in r['uncertain'] if not (x == hit[0] and rep is None)]
 import os; os.makedirs('established', exist_ok=True)
 json.dump(A, open('established/text.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(log), 'changes applied to Pass A'); [print(*x) for x in log if 'skipped' in x[1]]

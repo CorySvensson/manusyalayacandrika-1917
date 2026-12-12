@@ -541,7 +541,7 @@
   "kind": "verse",
   "chapter": 1,
   "printed_number": null,
-  "deva": "विप्राणां भूरवागुन्नतधनदनतोदुम्बराढ्या शुभा स्यात्\nप्राङ्निम्ना वारुणोच्चा चलदलसहिता भूः शुभा बाहुजानाम्।\nप्रागुच्चाब्धीशनिम्ना वटतरुसहिता भूर्विशां पादजानां\nसा सप्लक्षा तथा चेद् यमनतधरणी चान्यथा सर्ववर्ज्याः ॥",
+  "deva": "विप्राणां भूरवागुन्नतधनदनतोदुम्बराढ्या शुभा स्यात्\nप्राङ्निम्ना वारुणोच्चा चलदलसहिता भूः शुभा बाहुजानाम्।\nप्रागुच्चाब्धीशनिम्ना वटतरुसहिता भूर्विशां पादजानां\nसा सप्लक्षा तथा [1]चेद् यमनतधरणी चान्यथा सर्ववर्ज्याः ॥",
   "scan_page": [
    14
   ],
@@ -550,7 +550,7 @@
    "[1] 'वे' ख. ग. पाठः."
   ],
   "uncertain": [
-   "footnote figure 1 on this page not yet located in the text; check",
+   "footnote figure 1 located above-left of चेद् (pass B; review 2026-12-11)",
    "सर्ववर्ज्याः as printed",
    "pass B: Footnote figure: a small mark stands above-left of चेद्; taken as the figure 1 (passB/crops/p14_bot.png)."
   ],
@@ -912,7 +912,7 @@
   "kind": "verse",
   "chapter": 2,
   "printed_number": "16",
-  "deva": "नन्दद्वन्द्वपुटेन वा वृतितया बाह्यादिमध्यान्तिमा\nवीथ्यः स्युः परितः पिशाचदिविषद्वित्ताधिभूदण्डिनाम्।\nनागाम्ब्वग्निविनायकद्रुहिणनाम्नां चासु निन्द्याः स्मृताः\nपैशाचाग्न्यहिदण्डिनां गृहविधौ वीथ्यश्चतुर्दिक्ष्वपि ॥ १६ ॥",
+  "deva": "नन्दद्वन्द्वपुटेन वा वृति[1]तया बाह्यादिमध्यान्तिमा\nवीथ्यः स्युः परितः पिशाचदिविषद्वित्ताधिभूदण्डिनाम्।\nनागाम्ब्वग्निविनायकद्रुहिणनाम्नां चासु निन्द्याः स्मृताः\nपैशाचाग्न्यहिदण्डिनां गृहविधौ वीथ्यश्चतुर्दिक्ष्वपि ॥ १६ ॥",
   "scan_page": [
    17,
    18
@@ -922,13 +922,13 @@
    "[1] 'लतं बा' ग. पाठः."
   ],
   "uncertain": [
-   "footnote figure on p. 17 not located in the text",
+   "footnote figure 1 located over the second ति of वृतितया (pass B; review 2026-12-11)",
    "pass B: Footnote figure 1 stands above the second ति of वृतितया (passB/crops/p17_nanda.png); not an anusvāra.",
    "pass B: Footnote: 'बा' (ब with inner stroke) read on self-check; could be 'वा'."
   ],
   "notes": [
    "runs across the page break",
-   "footnote figure not located in the verse line (both passes)"
+   "figure located from the page: over the second ति of वृतितया (pass B)"
   ],
   "decisions": []
  },
@@ -1930,7 +1930,7 @@
   "kind": "verse",
   "chapter": 3,
   "printed_number": null,
-  "deva": "पूर्वं त्रिघ्नचतुर्दशाप्तपरिधेः सामान्यमुक्तो व्ययो\nनन्दघ्नेऽष्टहते च पङ्क्तिविहृते शिष्टो व्ययो वा भवेत्।\nसिद्धर्क्षे वसुभाजितेऽपि च चतुर्धेति व्ययः सर्वथा-\nस्याल्पत्वं परिकल्प्यमात्मजधनादीनां विनाशोऽन्यथा ॥",
+  "deva": "पूर्वं त्रिघ्नचतुर्दशाप्तपरिधेः सामान्यमुक्तो व्ययो\nनन्दघ्नेऽष्टहते च पङ्क्तिविहृते शिष्टो व्ययो वा भवेत्।\nसिद्धर्क्षे वसुभाजितेऽपि च चतुर्धेति व्ययः सर्वथा-\nस्याल्पत्वं परिक[1]ल्प्यमात्मजधनादीनां विनाशोऽन्यथा ॥",
   "scan_page": [
    26
   ],
@@ -1952,15 +1952,13 @@
   "kind": "verse",
   "chapter": 3,
   "printed_number": null,
-  "deva": "स्व[1]त्र्यंशेन युते तथेक्षणहते नाहेऽष्टभक्ते भवे-\nदायो वा पुनर्ऋक्षनिघ्नपरिधौ दिग्द्वन्द्वभक्ते वयः।\nबालत्वादिविशेषमात्रमवगन्तव्यं फलैः शेषत-\nस्तेषामेव गताब्दमानमिह तारुण्यं वयः शोभनम् ॥",
+  "deva": "स्वत्र्यंशेन युते तथेक्षणहते नाहेऽष्टभक्ते भवे-\nदायो वा पुनर्ऋक्षनिघ्नपरिधौ दिग्द्वन्द्वभक्ते वयः।\nबालत्वादिविशेषमात्रमवगन्तव्यं फलैः शेषत-\nस्तेषामेव गताब्दमानमिह तारुण्यं वयः शोभनम् ॥",
   "scan_page": [
    26
   ],
   "printed_page": "18",
   "footnotes": [],
-  "uncertain": [
-   "footnote figure 1 placed by sense at स्वत्र्यंशेन; check"
-  ],
+  "uncertain": [],
   "notes": [
    "ends ॥ with no printed number (39)"
   ],
@@ -2007,7 +2005,7 @@
   "kind": "verse",
   "chapter": 3,
   "printed_number": "42",
-  "deva": "क्षेत्रफले व्यययुक्ते नृपभक्ते वा ध्रुवादयः शिष्टाः।\nध्रुवध[1]ान्यजयविनाशाः खरकान्तमनःप्रसादसुमुखत्वम् ॥ ४२ ॥",
+  "deva": "क्षेत्रफले व्यययुक्ते नृपभक्ते वा ध्रुवादयः शिष्टाः।\nध्रुव[1]धान्यजयविनाशाः खरकान्तमनःप्रसादसुमुखत्वम् ॥ ४२ ॥",
   "scan_page": [
    27
   ],
@@ -2021,7 +2019,7 @@
   ],
   "notes": [],
   "decisions": [
-   "d027 (B): ध्रुवधान्य-; the mark over व is the footnote figure 1 (variant वधनधा), not an e-stroke"
+   "d027 (B): ध्रुवधान्य-; the mark over व is the footnote figure 1 (variant वभनधा), not an e-stroke"
   ]
  },
  {
@@ -2111,7 +2109,7 @@
   "printed_page": "20",
   "footnotes": [],
   "uncertain": [
-   "the print is faint at the top of this page: [त्त] and [उत्त] are restored by sense from traces (crops p028_v03.png, p028_v03_enh.png); आदेर्घनं read with doubt",
+   "the print is faint at the top of this page: तत्तद् is read from traces (decision d028) and [उत्त] is restored by sense (crops p028_v03.png, p028_v03_enh.png); आदेर्घनं read with doubt",
    "pass B: The two lines are very faintly printed. Line 1: second akṣara (त्त) and the त्त of उत्तर nearly invisible; ल्लु read from a hooked ligature (passB/crops/p28_v3c.png).",
    "pass B: Line 2: उत्तरार्द्धेन read from faint traces (त्त invisible; र्द्धे with reph) (passB/crops/p28_w.png); तत्तद्विस्ताराद् could also be read तत्ताद्विस्ताराद् (passB/crops/p28_v3d.png). As read, line 2 has 15 syllables, one short of the metre: an akṣara may be lost in the faint print.",
    "pass B: Self-check (passB/crops/p28_uttara_e.png): a dot above the end of उत्तरार्द्धेन may be an anusvāra (…र्द्धेनं); the akṣara before न might also be read ढे/द्वे. Left unresolved."
@@ -3372,7 +3370,7 @@
   "kind": "verse",
   "chapter": 5,
   "printed_number": null,
-  "deva": "एकाङ्घ्र्यूनादिदण्डोच्छ्रयमुपरि निधायोत्तरे वाजनं प्राक्\nतिर्यग्दण्डोच्छ्र्याङ्घ्र्यूनितबह[2]लतुलास्तासु वंशानुवृत्त्या।\nस्वार्धाक्रान्ता जयन्ती तदुपरि सुसमीकृत्य कृत्वानुवंशं\nनिश्छिद्रं छादयेत् स्वोचितघनफलकाप्रस्तरेणोर्ध्वभागम् ॥",
+  "deva": "एकाङ्घ्र्यूनादिदण्डोच्छ्रयमुपरि निधायोत्तरे वाजनं प्राक्\nतिर्यग्दण्डोच्छ्र्याङ्घ्र्यूनितबहल[2]तुलास्तासु वंशानुवृत्त्या।\nस्वार्धाक्रान्ता जयन्ती तदुपरि सुसमीकृत्य कृत्वानुवंशं\nनिश्छिद्रं छादयेत् स्वोचितघनफलकाप्रस्तरेणोर्ध्वभागम् ॥",
   "scan_page": [
    38,
    39
@@ -4443,7 +4441,7 @@
   "kind": "verse",
   "chapter": 7,
   "printed_number": "29",
-  "deva": "युग्मास्तुलाः स्तम्भलुपादयः स्युः\nसर्वास्त्वयुग्माः खलु पङ्क्तयस्ताः।\nनृगेहनिर्दिष्टकराधिकाश्चेद्\nविनाशदास्ताः खलु पङ्क्तयः स्युः ॥ २९ ॥",
+  "deva": "युग्मास्तुलाः स्तम्भलुपादय[1]ः स्युः\nसर्वास्त्वयुग्माः खलु पङ्क्तयस्ताः।\nनृगेहनिर्दिष्टकराधिकाश्चेद्\nविनाशदास्ताः खलु पङ्क्तयः स्युः ॥ २९ ॥",
   "scan_page": [
    48
   ],
@@ -4458,7 +4456,7 @@
    "beams in even numbers, rows in odd numbers"
   ],
   "decisions": [
-   "d074 (A): स्तम्भलुपादयः (द + य with an ai-like stroke over य: read दयः; the stroke is the footnote-free ornament of य, doubtful)"
+   "d074 (A): स्तम्भलुपादयः (द + य with an ai-like stroke over य: read दयः; the stroke over य is the footnote figure 1 (footnote placed with unit 243))"
   ]
  },
  {
@@ -4529,9 +4527,7 @@
   ],
   "printed_page": "40",
   "footnotes": [],
-  "uncertain": [
-   "footnote figure 1 not located on the page"
-  ],
+  "uncertain": [],
   "notes": [
    "ends ॥ with no printed number (33): cattle sheds"
   ],
@@ -4695,7 +4691,7 @@
   "kind": "verse",
   "chapter": 7,
   "printed_number": null,
-  "deva": "दण्डान्तं समतीत्य वप्रमुदितं मृद्भिः शिलाद्यैस्तथा\nश्रेष्ठं तत् परिखा तु मध्यममते शाखावृतिश्चाधमम्।\nतत्पानादिषु कण्टकिद्रुमलता ग्राह्याश्च वेण्वादयः\nकुर्याद् द्रव्यवशादिहैकमुदितान् वृक्षांश्च दिक्षु क्रमात् ॥",
+  "deva": "दण्डान्तं समतीत्य वप्रमुदितं मृद्भिः शिलाद्यैस्तथा\nश्रेष्ठं तत् परिखा तु मध्यममते शाखावृतिश्चाधमम्[1]।\nतत्पानादिषु कण्टकिद्रुमलता ग्राह्याश्च वेण्वादयः\nकुर्याद् द्रव्यवशादिहैकमुदितान् वृक्षांश्च दिक्षु क्रमात् ॥",
   "scan_page": [
    50
   ],
@@ -4718,14 +4714,14 @@
   "kind": "verse",
   "chapter": 7,
   "printed_number": "44",
-  "deva": "एवं निर्माप्य गेहं प्रथममिह वृतस्तन्त्रिवर्यस्तदन्ते\nतत्कर्तॄन् शिल्पिनस्तान् वलयमणिलसत्कुण्डलाद्यैर्य[1]थेष्टम्।\nसन्तोष्यापाद्य चैतत् स्वयमपि यजमानेन सम्यङ्मुहूर्ते\nगत्वा तद्वास्तुपूजाद्यखिलशुभविधिं साधु कुर्वीत तस्मिन् ॥४४॥",
+  "deva": "एवं निर्माप्य गेहं प्रथममिह वृतस्तन्त्रिवर्यस्तदन्ते\nतत्कर्तॄन् शिल्पिनस्तान् वलयमणिलसत्कुण्डलाद्यैर्यथेष्टम्।\nसन्तोष्यापाद्य चैतत् स्वयमपि यजमानेन सम्यङ्मुहूर्ते\nगत्वा तद्वास्तुपूजाद्यखिलशुभविधिं साधु कुर्वीत तस्मिन् ॥४४॥",
   "scan_page": [
    50
   ],
   "printed_page": "42",
   "footnotes": [],
   "uncertain": [
-   "footnote figure 1 placed by sense at यथेष्टम्; a stain over the end of line 2",
+   "the footnote of p. 42 belongs to unit 257 (pass B located the figure); a stain over the end of line 2",
    "pass B: तत्कर्तॄन्: printed with a double-ṛ sign (र्तॄ); read so.",
    "pass B: यथेष्टम् and सम्यङ्: a stain covers part of line 2-3; read so."
   ],
