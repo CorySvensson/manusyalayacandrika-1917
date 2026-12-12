@@ -38,8 +38,8 @@ The two passes were compared by script word by word: about 3,340 words each, 77 
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural. An outside human proofreader is the condition for version 1.0.
 - Many units carry a recorded doubt (`uncertain` in `established/text.json`), mostly faint or broken type. Four akṣaras lost in the binding margin (scan p. 18: [या]वत्, [म]र्यादा-) or too faint to read (scan p. 28: [उत्त]रादेः) are supplied by sense in square brackets.
 - The other Internet Archive scan catalogued under this title (`in.ernet.dli.2015.281060`) holds a different work, so no second copy of the print could be compared.
-- A few footnote figures could not be seen on the page (units 75, 139, 150, 168, 192); there the figure is placed by sense and the unit's `uncertain` list says so. In unit 67 the footnote is attached by sense with no figure in the verse.
-- Pass A planned a separate self-check of its own reading; it was not run, and the comparison with pass B took its place. Pass A committed every 6 to 8 verses, not every 5 as `PROTOCOL.md` asks; pass B kept the rule.
+- A few footnote figures could not be seen on the page (units 31, 61 (figure 2), 75, 108, 139, 150, 168, 192); there the figure is placed by sense near the letters the variant concerns, the unit's `uncertain` list says so, and the position is approximate. In unit 67 the footnote is attached by sense with no figure in the verse.
+- Pass A planned a separate self-check of its own reading; it was not run, and the comparison with pass B took its place. Neither pass kept the every-5-verses commit rule of `PROTOCOL.md` exactly: commits hold 1 to 9 verses, most 5 to 7 (see the git history).
 - The scan PDF itself (`source/scan.pdf`) is not in the repository; rebuild it from the Internet Archive page images (below).
 - No outside e-text was used.
 

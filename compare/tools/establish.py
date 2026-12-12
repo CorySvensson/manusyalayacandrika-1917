@@ -31,15 +31,15 @@ for d in rows:
     log.append((d['id'], old, '->', new))
 # footnote figures placed from the page images (review 2026-12-11): (unit, old, new); each must match once
 FIGFIX = [
-    (112, 'ध्रुवध[1]ान्य', 'ध्रुव[1]धान्य'),          # figure stands over व (whole-akṣara boundary)
-    (185, 'बह[2]लतुला', 'बहल[2]तुला'),              # figure stands over तु
+    (112, 'ध्रुवध[1]ान्य', 'ध्रुव[1]धान्य'),          # figure seen over व; [n] follows that akṣara
+    (185, 'बह[2]लतुला', 'बहलतु[2]ला'),              # figure seen over तु
     (109, 'स्व[1]त्र्यंशेन', 'स्वत्र्यंशेन'),          # footnote belongs to 108 (compare/footnotes.tsv)
-    (108, 'परिकल्प्यमा', 'परिक[1]ल्प्यमा'),          # variant 'ल्य' for ल्प्य
+    (108, 'परिकल्प्यमा', 'परिक[1]ल्प्यमा'),          # no figure seen; placed by sense: variant 'ल्य' for ल्प्य (अभिकल्प्य in unit 107 fits too)
     (258, 'र्य[1]थेष्टम्', 'र्यथेष्टम्'),            # footnote belongs to 257
-    (257, 'चाधमम्।', 'चाधमम्[1]।'),               # variant 'मा ।' for the closing म।
-    (243, 'लुपादयः', 'लुपादय[1]ः'),               # figure stands over य
-    (31, 'तथा चेद्', 'तथा [1]चेद्'),               # figure stands above-left of चेद्
-    (52, 'वृतितया', 'वृति[1]तया'),                 # figure stands over the second ति
+    (257, 'चाधमम्।', 'चाधम[1]म्।'),               # figure seen over the first म of -धमम् (recheck 2026-12-12)
+    (243, 'लुपादयः', 'लुपादय[1]ः'),               # figure seen over य
+    (31, 'तथा चेद्', 'तथा [1]चेद्'),               # no figure seen (the mark is the e-mātrā of चे); placed by sense: variant 'वे' for चे
+    (52, 'वृतितया', 'वृतित[1]या'),                 # figure seen over the त of तया
 ]
 for u, a, b in FIGFIX:
     r = byn[u]
@@ -56,10 +56,12 @@ for r in A:
     r['decisions'] = [f"{d['id']} ({dec[d['id']]['decision']}): {dec[d['id']]['page_shows']}" for d in rows if int(d['unitA']) == r['n']]
 # doubts settled by the comparison (review 2026-12-11): (unit, start of the doubt, replacement or None to drop)
 SETTLED = [
-    (31, 'footnote figure 1 on this page not yet located', 'footnote figure 1 located above-left of चेद् (pass B; review 2026-12-11)'),
-    (52, 'footnote figure on p. 17 not located', 'footnote figure 1 located over the second ति of वृतितया (pass B; review 2026-12-11)'),
+    (31, 'footnote figure 1 on this page not yet located', 'no footnote figure is visible (the mark above चे is its e-mātrā); figure 1 placed by sense at चेद्, the variant \'वे\' being for चे'),
+    (52, 'footnote figure on p. 17 not located', 'footnote figure 1 seen over the त of तया in वृतितया (recheck 2026-12-12)'),
     (109, 'footnote figure 1 placed by sense', None),
-    (258, 'footnote figure 1 placed by sense', 'the footnote of p. 42 belongs to unit 257 (pass B located the figure); a stain over the end of line 2'),
+    (258, 'footnote figure 1 placed by sense', 'the footnote of scan p. 50 belongs to unit 257, where the figure is seen; a stain over the end of line 2'),
+    (108, 'pass B: Figure 1 not clearly visible', 'no footnote figure is visible on scan p. 26; figure 1 placed by sense at परिकल्प्य (the variant \'ल्य\' would fit अभिकल्प्य in unit 107 equally)'),
+    (55, 'first akṣara of lines 1 and 3 lost in the gutter', 'first akṣara of lines 1 and 3 lost in the gutter of this scan: [या] and [म] supplied by sense (the other DLI scan, 281060, is a different work)'),
     (247, 'footnote figure 1 not located', None),
     (118, 'the print is faint at the top of this page: [त्त] and [उत्त]', 'the print is faint at the top of this page: तत्तद् is read from traces (decision d028) and [उत्त] is restored by sense (crops p028_v03.png, p028_v03_enh.png); आदेर्घनं read with doubt'),
 ]

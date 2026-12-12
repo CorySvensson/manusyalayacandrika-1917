@@ -550,7 +550,7 @@
    "[1] 'वे' ख. ग. पाठः."
   ],
   "uncertain": [
-   "footnote figure 1 located above-left of चेद् (pass B; review 2026-12-11)",
+   "no footnote figure is visible (the mark above चे is its e-mātrā); figure 1 placed by sense at चेद्, the variant 'वे' being for चे",
    "सर्ववर्ज्याः as printed",
    "pass B: Footnote figure: a small mark stands above-left of चेद्; taken as the figure 1 (passB/crops/p14_bot.png)."
   ],
@@ -912,7 +912,7 @@
   "kind": "verse",
   "chapter": 2,
   "printed_number": "16",
-  "deva": "नन्दद्वन्द्वपुटेन वा वृति[1]तया बाह्यादिमध्यान्तिमा\nवीथ्यः स्युः परितः पिशाचदिविषद्वित्ताधिभूदण्डिनाम्।\nनागाम्ब्वग्निविनायकद्रुहिणनाम्नां चासु निन्द्याः स्मृताः\nपैशाचाग्न्यहिदण्डिनां गृहविधौ वीथ्यश्चतुर्दिक्ष्वपि ॥ १६ ॥",
+  "deva": "नन्दद्वन्द्वपुटेन वा वृतित[1]या बाह्यादिमध्यान्तिमा\nवीथ्यः स्युः परितः पिशाचदिविषद्वित्ताधिभूदण्डिनाम्।\nनागाम्ब्वग्निविनायकद्रुहिणनाम्नां चासु निन्द्याः स्मृताः\nपैशाचाग्न्यहिदण्डिनां गृहविधौ वीथ्यश्चतुर्दिक्ष्वपि ॥ १६ ॥",
   "scan_page": [
    17,
    18
@@ -922,13 +922,13 @@
    "[1] 'लतं बा' ग. पाठः."
   ],
   "uncertain": [
-   "footnote figure 1 located over the second ति of वृतितया (pass B; review 2026-12-11)",
+   "footnote figure 1 seen over the त of तया in वृतितया (recheck 2026-12-12)",
    "pass B: Footnote figure 1 stands above the second ति of वृतितया (passB/crops/p17_nanda.png); not an anusvāra.",
    "pass B: Footnote: 'बा' (ब with inner stroke) read on self-check; could be 'वा'."
   ],
   "notes": [
    "runs across the page break",
-   "figure located from the page: over the second ति of वृतितया (pass B)"
+   "figure seen on the page over the त of तया in वृतितया"
   ],
   "decisions": []
  },
@@ -979,7 +979,7 @@
   "printed_page": "10",
   "footnotes": [],
   "uncertain": [
-   "first akṣara of lines 1 and 3 lost in the gutter of this scan: [य] and [म] supplied by sense; check the second scan (281060)",
+   "first akṣara of lines 1 and 3 lost in the gutter of this scan: [या] and [म] supplied by sense (the other DLI scan, 281060, is a different work)",
    "pass B: यावत् (line 1) and मर्यादा (line 3): these two lines start further left than the others and their first akṣara is lost in the dark gutter of the scan; only the right stroke of या and the reph over या survive. या and म supplied by conjecture (passB/crops/p18_left_enh.png).",
    "pass B: क्रमात्: final त् broken in print."
   ],
@@ -1939,7 +1939,7 @@
    "[1] 'ल्य' क. ख. पाठः."
   ],
   "uncertain": [
-   "pass B: Figure 1 not clearly visible; placed at ल्प्य of परिकल्प्यम् because the variant 'ल्य' fits only there (passB/crops/p26_mid.png).",
+   "no footnote figure is visible on scan p. 26; figure 1 placed by sense at परिकल्प्य (the variant 'ल्य' would fit अभिकल्प्य in unit 107 equally)",
    "pass B: सिद्धर्क्षे: conjunct read द्ध with reph on क्षे."
   ],
   "notes": [
@@ -3370,7 +3370,7 @@
   "kind": "verse",
   "chapter": 5,
   "printed_number": null,
-  "deva": "एकाङ्घ्र्यूनादिदण्डोच्छ्रयमुपरि निधायोत्तरे वाजनं प्राक्\nतिर्यग्दण्डोच्छ्र्याङ्घ्र्यूनितबहल[2]तुलास्तासु वंशानुवृत्त्या।\nस्वार्धाक्रान्ता जयन्ती तदुपरि सुसमीकृत्य कृत्वानुवंशं\nनिश्छिद्रं छादयेत् स्वोचितघनफलकाप्रस्तरेणोर्ध्वभागम् ॥",
+  "deva": "एकाङ्घ्र्यूनादिदण्डोच्छ्रयमुपरि निधायोत्तरे वाजनं प्राक्\nतिर्यग्दण्डोच्छ्र्याङ्घ्र्यूनितबहलतु[2]लास्तासु वंशानुवृत्त्या।\nस्वार्धाक्रान्ता जयन्ती तदुपरि सुसमीकृत्य कृत्वानुवंशं\nनिश्छिद्रं छादयेत् स्वोचितघनफलकाप्रस्तरेणोर्ध्वभागम् ॥",
   "scan_page": [
    38,
    39
@@ -4691,7 +4691,7 @@
   "kind": "verse",
   "chapter": 7,
   "printed_number": null,
-  "deva": "दण्डान्तं समतीत्य वप्रमुदितं मृद्भिः शिलाद्यैस्तथा\nश्रेष्ठं तत् परिखा तु मध्यममते शाखावृतिश्चाधमम्[1]।\nतत्पानादिषु कण्टकिद्रुमलता ग्राह्याश्च वेण्वादयः\nकुर्याद् द्रव्यवशादिहैकमुदितान् वृक्षांश्च दिक्षु क्रमात् ॥",
+  "deva": "दण्डान्तं समतीत्य वप्रमुदितं मृद्भिः शिलाद्यैस्तथा\nश्रेष्ठं तत् परिखा तु मध्यममते शाखावृतिश्चाधम[1]म्।\nतत्पानादिषु कण्टकिद्रुमलता ग्राह्याश्च वेण्वादयः\nकुर्याद् द्रव्यवशादिहैकमुदितान् वृक्षांश्च दिक्षु क्रमात् ॥",
   "scan_page": [
    50
   ],
@@ -4721,7 +4721,7 @@
   "printed_page": "42",
   "footnotes": [],
   "uncertain": [
-   "the footnote of p. 42 belongs to unit 257 (pass B located the figure); a stain over the end of line 2",
+   "the footnote of scan p. 50 belongs to unit 257, where the figure is seen; a stain over the end of line 2",
    "pass B: तत्कर्तॄन्: printed with a double-ṛ sign (र्तॄ); read so.",
    "pass B: यथेष्टम् and सम्यङ्: a stain covers part of line 2-3; read so."
   ],
