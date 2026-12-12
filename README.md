@@ -15,7 +15,7 @@ A letter-by-letter transcription of the Manuṣyālayacandrikā ("moonlight on h
 
 All seven chapters are transcribed: 246 verses, the title, the chapter headings and the colophons. The editor's footnotes (readings of his manuscripts क, ख, ग) are kept in `established/text.json`. The English and Sanskrit title pages, the preface and the publisher's list are not transcribed.
 
-It records what is printed. Misprints stay as printed and are listed in `compare/decisions.tsv` (for example सवसारा- for सर्वसारा-, नदुपरि for तदुपरि). The edition prints verse numbers only for some verses; the numbering is continuous, so a verse's number can be counted from its position (the printed number is in `printed_number`; most unnumbered verses give the counted number in `notes`). It is not a translation and not a critical edition.
+It records what is printed. Misprints stay as printed. Those found where the two passes differed are listed in `compare/decisions.tsv` (for example सवसारा- for सर्वसारा-, नदुपरि for तदुपरि). The edition prints verse numbers only for some verses; the numbering is continuous, so a verse's number can be counted from its position (the printed number is in `printed_number`; most unnumbered verses give the counted number in `notes`). It is not a translation and not a critical edition.
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit).
 
