@@ -37,7 +37,7 @@ FIGFIX = [
     (108, 'परिकल्प्यमा', 'परिक[1]ल्प्यमा'),          # no figure seen; placed by sense: variant 'ल्य' for ल्प्य (अभिकल्प्य in unit 107 fits too)
     (258, 'र्य[1]थेष्टम्', 'र्यथेष्टम्'),            # footnote belongs to 257
     (257, 'चाधमम्।', 'चाधम[1]म्।'),               # figure seen over the first म of -धमम् (recheck 2026-12-12)
-    (243, 'लुपादयः', 'लुपादय[1]ः'),               # figure seen over य
+    (243, 'लुपादयः', 'लुपादयः[1]'),               # figure seen over य; [n] follows the whole akṣara यः
     (31, 'तथा चेद्', 'तथा [1]चेद्'),               # no figure seen (the mark is the e-mātrā of चे); placed by sense: variant 'वे' for चे
     (52, 'वृतितया', 'वृतित[1]या'),                 # figure seen over the त of तया
 ]
@@ -64,6 +64,11 @@ SETTLED = [
     (55, 'first akṣara of lines 1 and 3 lost in the gutter', 'first akṣara of lines 1 and 3 lost in the gutter of this scan: [या] and [म] supplied by sense (the other DLI scan, 281060, is a different work)'),
     (247, 'footnote figure 1 not located', None),
     (118, 'the print is faint at the top of this page: [त्त] and [उत्त]', 'the print is faint at the top of this page: तत्तद् is read from traces (decision d028) and [उत्त] is restored by sense (crops p028_v03.png, p028_v03_enh.png); आदेर्घनं read with doubt'),
+]
+SETTLED += [
+    (61, 'positions of footnote figures 1-3', 'footnote figures: the page prints २ (not १) over गा of -नागान्; taken as figure 1 by sense, since footnote 1 reads \'गौ\' (a misnumbered figure in the print); figure 3 seen over वृ of बाह्यावृतौ; figure 2 not seen, placed by sense at मुख्यं'),
+    (61, 'रोगेरनागौन् as printed', 'रोगेरनागान्: the mark over गा is the footnote figure, not an au-mātrā (decision d017)'),
+    (112, 'footnote figure 1 above ध्रुवे', 'footnote figure 1 seen over व of ध्रुव- (the mark is the figure, not an e-mātrā: decision d027)'),
 ]
 for u, start, rep in SETTLED:
     r = byn[u]; hit = [x for x in r['uncertain'] if x.startswith(start)]

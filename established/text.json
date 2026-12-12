@@ -1101,8 +1101,8 @@
    "[1] 'गौ', [2] 'खमु' (!), [3] 'वृति स्युः' ग. पाठः."
   ],
   "uncertain": [
-   "positions of footnote figures 1-3: 1 above नागौन्, 3 above बाह्यावृतौ; figure 2 not clearly seen (placed at मुख्यं by sense)",
-   "रोगेरनागौन् as printed",
+   "footnote figures: the page prints २ (not १) over गा of -नागान्; taken as figure 1 by sense, since footnote 1 reads 'गौ' (a misnumbered figure in the print); figure 3 seen over वृ of बाह्यावृतौ; figure 2 not seen, placed by sense at मुख्यं",
+   "रोगेरनागान्: the mark over गा is the footnote figure, not an au-mātrā (decision d017)",
    "pass B: रोगेरनागान्: figure 2 above गा (passB/crops/p19_roga_x2.png).",
    "pass B: मिन्द्वर्गलम्: conjunct read न्द्व (passB/crops/p19_indra.png).",
    "pass B: Figure 3 stands above वृ of बाह्यावृतौ (passB/crops/p19_bhuyah.png)."
@@ -2014,7 +2014,7 @@
    "[1] 'वभनधा' ख. पाठः."
   ],
   "uncertain": [
-   "footnote figure 1 above ध्रुवे (reading ध्रुवे / वधनधा)",
+   "footnote figure 1 seen over व of ध्रुव- (the mark is the figure, not an e-mātrā: decision d027)",
    "pass B: ध्रुवधान्य: above व stand two marks that look like an e/ai-mātrā; one is taken as the footnote figure 1 (variant 'वभनधा' for वधान्य?). Could also be read ध्रुवैधान्य (passB/crops/p27_dhruva_x.png)."
   ],
   "notes": [],
@@ -4441,7 +4441,7 @@
   "kind": "verse",
   "chapter": 7,
   "printed_number": "29",
-  "deva": "युग्मास्तुलाः स्तम्भलुपादय[1]ः स्युः\nसर्वास्त्वयुग्माः खलु पङ्क्तयस्ताः।\nनृगेहनिर्दिष्टकराधिकाश्चेद्\nविनाशदास्ताः खलु पङ्क्तयः स्युः ॥ २९ ॥",
+  "deva": "युग्मास्तुलाः स्तम्भलुपादयः[1] स्युः\nसर्वास्त्वयुग्माः खलु पङ्क्तयस्ताः।\nनृगेहनिर्दिष्टकराधिकाश्चेद्\nविनाशदास्ताः खलु पङ्क्तयः स्युः ॥ २९ ॥",
   "scan_page": [
    48
   ],
